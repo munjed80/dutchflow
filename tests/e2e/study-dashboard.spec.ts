@@ -17,3 +17,19 @@ test("dashboard does not fabricate progress on an unavailable account lookup",as
  await expect(page.getByRole("progressbar")).toHaveCount(0);
  await expect(page.locator(".dashboard-plan ol")).toHaveCount(0);
 });
+
+test("adaptive dashboard prioritizes recent needs and confirms local reset",async({page})=>{
+ await page.addInitScript(()=>{if(!localStorage.getItem("test-seeded")){localStorage.setItem("test-seeded","yes");localStorage.setItem("dutchflow-study-memory-v1",JSON.stringify({version:1,evidence:[{lesson:"introductions",skill:"listening",attempts:4,needsPractice:3,recent:[{attempts:4,needsPractice:3}]}],schedule:{}}));localStorage.setItem("dutchflow-progress-v1",JSON.stringify({completedLessons:["introductions"]}));}});
+ await page.goto("/study");
+ await expect(page.getByRole("heading",{name:"موضوعات تحتاج إلى تدريب"})).toBeVisible();
+ await page.getByRole("button",{name:"15 دقيقة",exact:true}).click();
+ await expect(page.locator(".dashboard-plan ol").first().locator("a").first()).toHaveAttribute("href","/learn/introductions/listening");
+ await page.getByRole("button",{name:"حذف السجل",exact:true}).click();
+ await page.getByRole("button",{name:"إلغاء",exact:true}).click();
+ await expect(page.getByRole("heading",{name:"موضوعات تحتاج إلى تدريب"})).toBeVisible();
+ await page.getByRole("button",{name:"حذف السجل",exact:true}).click();
+ await page.getByRole("button",{name:"نعم، احذف السجل"}).click();
+ await expect(page.getByRole("heading",{name:"موضوعات تحتاج إلى تدريب"})).toHaveCount(0);
+ await expect(page.getByRole("progressbar",{name:"إنجاز A1"})).toHaveAttribute("aria-valuenow","1");
+ expect(await page.evaluate(()=>localStorage.getItem("dutchflow-study-memory-v1"))).toBeNull();
+});
