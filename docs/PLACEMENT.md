@@ -2,7 +2,7 @@
 
 ## Product scope
 
-`/placement` helps a learner choose where to begin or what to review in the existing introductory A1 path. It is free for guests and account holders. Entry links are on the homepage, lesson catalogue, and exams page. Full practice exams remain a separate future offer at €4.95 per attempt; checkout is still disabled.
+`/placement` starts with an A1 foundation check and offers `/placement/a2`, a separate 12-question follow-up for strong, balanced foundation results. Both remain informal diagnostics, not CEFR certification. It is free for guests and account holders. Entry links are on the homepage, lesson catalogue, and exams page. Full practice exams remain a separate future offer at €4.95 per attempt; checkout is still disabled.
 
 There are 16 questions: six vocabulary/expressions, five sentence-structure questions, and five short-reading questions. A learner can choose an option or explicitly choose “I don't know” (represented as `null`). All questions require one of those responses before grading. The learner can navigate back, review, and edit answers. There is no countdown.
 
@@ -12,7 +12,7 @@ The result contains correct/total counts, a breakdown by skill, explanatory feed
 | --- | --- |
 | 0–7 | Start with the foundations |
 | 8–12 | Review material that needs reinforcement |
-| 13–16 | Broaden practice through everyday situations |
+| 13–16 | Offer A2 follow-up only if each measured skill reaches 60%; otherwise recommend targeted A1 review |
 
 The thresholds are product heuristics and have not been calibrated. The check does not assess listening, speaking, or writing, mark lessons completed, issue a certificate, or grant exam entitlements. Repeated attempts can benefit from memorizing answers. A qualified Dutch/Arabic language review is still required.
 
@@ -39,3 +39,7 @@ Bump `revision` whenever prompts, options, answer keys, explanations, skills, or
 `npm run content:check` validates the bank, unique IDs/options, answer indexes, skill references, languages, and existing lesson links. `npm test` also checks public/private separation, incomplete/tampered submissions, unknown answers, score boundaries, and lesson recommendations. `npm run test:e2e` checks the real UI/API, tab reload/resume, changes before grading, failure/retry, mobile results, and absence of explanations from initial HTML/client scripts. The existing account and lesson tests continue to run.
 
 No database migration, authentication configuration, audio API, or payment configuration is required for this feature.
+
+## A2 follow-up
+
+The A2 bank has four questions per measured skill and its own revision and session draft. The same stateless grading API selects a known bank by revision. A1 results of at least 80% overall and 60% per skill recommend the follow-up. A2 results of at least 80% overall and 60% per skill indicate strong performance in the sample; 50–79% or an uneven strong score recommends targeted A2 practice, and below 50% recommends reinforcing A1. These are uncalibrated routing heuristics, not proficiency determinations. B1 is not measured. No account or database is required.
