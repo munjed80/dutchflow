@@ -1,4 +1,4 @@
-import { placementBank } from "@/lib/server/placement";
+import { placementBankForRevision } from "@/lib/server/placement";
 import { gradePlacement, validAnswers } from "@/lib/placement-scoring";
 
 export const runtime = "nodejs";
@@ -28,7 +28,8 @@ export async function POST(request: Request) {
   if (!body || typeof body !== "object" || Array.isArray(body)) return json({ error: "invalid-body" }, 400);
   const submission = body as Record<string, unknown>;
   if (Object.keys(submission).some((key) => !["revision", "answers"].includes(key))) return json({ error: "invalid-body" }, 400);
-  if (submission.revision !== placementBank.revision) return json({ error: "outdated-version" }, 409);
+  const placementBank = placementBankForRevision(submission.revision);
+  if (!placementBank) return json({ error: "outdated-version" }, 409);
   if (!validAnswers(submission.answers, placementBank)) return json({ error: "invalid-answers" }, 400);
   // Stateless free practice: no identity, purchase, completion, or client-provided score is used.
   return json(gradePlacement(placementBank, submission.answers));
