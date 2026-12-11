@@ -1,5 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 import bank from "../../src/data/placement.json";
+import a2Bank from "../../src/data/placement-a2.json";
 
 async function answerFrom(page: Page, start = 0, unknown = false) {
   for (let index = start; index < bank.questions.length; index++) {
@@ -38,6 +39,7 @@ test("a guest can resume, revise, retry a failed submission, and follow specific
   await page.unroute("**/api/placement");
   await page.getByRole("button", { name: "أعد إرسال الإجابات" }).click();
   await expect(page.locator(".placement-score strong")).toHaveText("15");
+  await expect(page.getByRole("link", { name: /تابع إلى تقييم A2/ })).toHaveAttribute("href", "/placement/a2");
   await expect(page.locator(".placement-recommendations a")).toHaveCount(1);
   await expect(page.locator(".placement-recommendations a")).toHaveAttribute("href", "/learn/personal-details");
   await page.getByText("راجع الإجابات والتوضيحات", { exact: true }).click();
@@ -114,4 +116,24 @@ test("entry points stay discoverable, malformed drafts are discarded, and answer
   await expect(page.getByText("قيد الإعداد", { exact: true })).toBeVisible();
   await expect(page.locator(".exam-price")).toHaveCount(0);
   await expect(page.getByText("€4.95")).toHaveCount(0);
+});
+
+
+test("strong A1 results lead to a separate A2 diagnostic with targeted guidance", async ({ page }) => {
+  await page.goto("/placement");
+  await page.getByRole("button", { name: "ابدأ الاختبار المجاني" }).click();
+  await answerFrom(page);
+  await page.getByRole("button", { name: "اعرض نتيجتي" }).click();
+  await page.getByRole("link", { name: /تابع إلى تقييم A2/ }).click();
+  await expect(page).toHaveURL(/\/placement\/a2$/);
+  await page.getByRole("button", { name: "ابدأ الاختبار المجاني" }).click();
+  for (let i = 0; i < a2Bank.questions.length; i++) {
+    await expect(page.getByRole("heading", { name: `السؤال ${i + 1} من 12`, exact: true })).toBeVisible();
+    await page.getByRole("radio").nth(a2Bank.questions[i].correctIndex).check();
+    await page.getByRole("button", { name: i === 11 ? "راجع إجاباتي" : "السؤال التالي", exact: true }).click();
+  }
+  await page.getByRole("button", { name: "اعرض نتيجتي" }).click();
+  await expect(page.getByRole("heading", { name: "نتيجة قوية في عيّنة A2" })).toBeVisible();
+  await expect(page.locator(".placement-score strong")).toHaveText("12");
+  await expect(page.getByRole("link", { name: /انتقل إلى مسار A2/ })).toHaveAttribute("href", "/a2");
 });
