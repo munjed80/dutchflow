@@ -1,0 +1,3 @@
+# Personal study dashboard
+
+The /study page combines the existing learning and review providers without adding a database or account requirement. Progress reflects completed lessons only, not proficiency. Users choose A1 or A2; existing A2 completion suggests A2 by default. The plan combines the first incomplete lesson (or final review), saved phrase review or vocabulary, and a reading resource. Duration estimates are suggestions, not tracked time. Account lookup failures do not produce personalized progress or tasks. Review remains browser-local. The selected track is session UI state only; diagnostic results, spaced repetition and skill mastery estimation are future work. No new data is stored.
