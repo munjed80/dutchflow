@@ -8,11 +8,13 @@ import { validAnswers } from "@/lib/placement-scoring";
 type Phase = "intro" | "questions" | "review" | "result";
 type Draft = { revision: string; answers: PlacementAnswers; index: number; review: boolean };
 const DRAFT_KEY = "dutchflow-placement-draft-v1";
-const limitation = "هذا الاختبار يقترح نقطة بداية داخل مسار A1؛ لا يحدد مستواك الرسمي، ولا يقيس الاستماع أو المحادثة أو الكتابة.";
+const limitation = "هذا تقييم استرشادي للمفردات والقواعد والقراءة، وليس تحديداً رسمياً لمستوى CEFR. لا يقيس الاستماع أو المحادثة أو الكتابة.";
 
 export function PlacementCheck({ assessment, lessons }: {
   assessment: PublicPlacement; lessons: { slug: string; title: string }[];
 }) {
+  const stage = assessment.revision.startsWith("start-a2-") ? "A2" : "A1";
+  const draftKey = stage === "A2" ? `${DRAFT_KEY}-a2` : DRAFT_KEY;
   const [phase, setPhase] = useState<Phase>("intro");
   const [answers, setAnswers] = useState<PlacementAnswers>({});
   const [index, setIndex] = useState(0);
@@ -30,27 +32,27 @@ export function PlacementCheck({ assessment, lessons }: {
 
   useEffect(() => {
     try {
-      const saved = sessionStorage.getItem(DRAFT_KEY);
+      const saved = sessionStorage.getItem(draftKey);
       if (saved) {
         const value = JSON.parse(saved);
         if (value && value.revision === assessment.revision && validAnswers(value.answers, assessment, true)
           && Number.isInteger(value.index) && value.index >= 0 && value.index < assessment.questions.length && typeof value.review === "boolean") {
           if (Object.keys(value.answers).length) setDraft(value);
         } else {
-          sessionStorage.removeItem(DRAFT_KEY);
+          sessionStorage.removeItem(draftKey);
           setStorageWarning("تغيّر الاختبار أو تعذّر استعادة الإجابات القديمة. ابدأ محاولة جديدة.");
         }
       }
     } catch { setStorageWarning("تعذّر استعادة إجابات سابقة. يمكنك بدء الاختبار هنا."); }
     setReady(true);
-  }, [assessment]);
+  }, [assessment, draftKey]);
 
   useEffect(() => {
     if (!ready || phase === "intro") return;
     try {
-      sessionStorage.setItem(DRAFT_KEY, JSON.stringify({ revision: assessment.revision, answers, index, review: phase === "review" || phase === "result" } satisfies Draft));
+      sessionStorage.setItem(draftKey, JSON.stringify({ revision: assessment.revision, answers, index, review: phase === "review" || phase === "result" } satisfies Draft));
     } catch { setStorageWarning("تعذّر حفظ إجاباتك في هذا التبويب. أكمل الاختبار دون تحديث الصفحة."); }
-  }, [answers, index, phase, ready, assessment.revision]);
+  }, [answers, index, phase, ready, assessment.revision, draftKey]);
 
   useEffect(() => {
     if (phase !== "intro") heading.current?.focus();
@@ -88,7 +90,7 @@ export function PlacementCheck({ assessment, lessons }: {
     {storageWarning && <p className="placement-note" role="status">{storageWarning}</p>}
     {phase === "intro" && <div className="panel placement-card">
       <span className="eyebrow">من 5 إلى 10 دقائق · بدون حساب</span>
-      <h2>16 سؤالاً لاختيار خطوتك التالية</h2>
+      <h2>{assessment.questions.length} سؤالاً لاختيار خطوتك التالية</h2>
       <p>أجب بحسب ما تعرفه الآن. إن لم تعرف الإجابة، اختر «لا أعرف» بدلاً من التخمين. يمكنك الرجوع لأي سؤال قبل عرض النتيجة.</p>
       <ul className="placement-facts"><li>مفردات وتعبيرات يومية.</li><li>تركيب جمل هولندية بسيطة.</li><li>فهم مواعيد وتعليمات ورسائل قصيرة.</li></ul>
       <p className="placement-note">{limitation}</p>
@@ -143,11 +145,13 @@ export function PlacementCheck({ assessment, lessons }: {
         <p className="placement-score"><strong>{result.correct}</strong><span>من {result.total} إجابة صحيحة</span></p>
         {result.unknown > 0 && <p className="quiet">اخترت «لا أعرف» في {result.unknown} من الأسئلة.</p>}
         <p>{result.guidance.description}</p><p className="placement-note">{limitation}</p>
+        {result.guidance.followUp && <Link className="button button-primary" href="/placement/a2">تابع إلى تقييم A2 ←</Link>}
+        {!result.guidance.followUp && result.guidance.nextLevel === "A2" && <Link className="button button-primary" href="/a2">انتقل إلى مسار A2 ←</Link>}
       </div>
       <div className="placement-skills">{result.skills.map((skill) => <div className="panel" key={skill.id}><h3>{skill.title}</h3><p><strong>{skill.correct}</strong> من {skill.total}</p></div>)}</div>
       <section className="panel placement-card" aria-labelledby="recommendations-heading"><span className="eyebrow">خطوتك التالية</span><h2 id="recommendations-heading">دروس مقترحة للمراجعة</h2>
-        {result.recommendations.length ? <><p>اخترنا حتى ثلاثة دروس مرتبطة بإجاباتك غير الصحيحة.</p><div className="placement-recommendations">{result.recommendations.map((recommendation) => <Link key={recommendation.lessonSlug} href={`/learn/${recommendation.lessonSlug}`}><span>{lessons.find((lesson) => lesson.slug === recommendation.lessonSlug)?.title}</span><span aria-hidden="true">←</span></Link>)}</div></> : <p>لم تظهر أخطاء في هذه العيّنة. اختر موقفاً جديداً من الدروس وطبّق الجمل بصوتك.</p>}
-        <Link className="text-link" href="/learn">استكشف جميع الدروس المجانية ←</Link>
+        {result.recommendations.length ? <><p>اخترنا حتى ثلاثة دروس مرتبطة بإجاباتك غير الصحيحة.</p><div className="placement-recommendations">{result.recommendations.map((recommendation) => <Link key={recommendation.lessonSlug} href={`/learn/${recommendation.lessonSlug}`}><span>{lessons.find((lesson) => lesson.slug === recommendation.lessonSlug)?.title}</span><span aria-hidden="true">←</span></Link>)}</div></> : <p>لم تظهر أخطاء في هذه العيّنة. تابع الخطوة المقترحة أعلاه ودرّب المهارات الأخرى.</p>}
+        <Link className="text-link" href={stage === "A2" ? "/a2" : "/learn"}>استكشف جميع الدروس المجانية ←</Link>
       </section>
       <details className="panel placement-card placement-corrections"><summary>راجع الإجابات والتوضيحات</summary>
         <ol>{result.review.map((item, questionIndex) => {
