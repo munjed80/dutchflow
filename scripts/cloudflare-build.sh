@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# Keep the normal application lockfile unchanged; the adapter is isolated to the deployment build.
+npm ci
+npm install --no-save --package-lock=false @opennextjs/cloudflare@1.20.3 wrangler@4
+export DUTCHFLOW_GUEST_ONLY=true
+npx --no-install opennextjs-cloudflare build
