@@ -1,9 +1,9 @@
-export function validatePlacement(bank, lessons) {
+export function validatePlacement(bank, lessons, expectedCount = 16) {
   const errors = [];
   const text = (value) => typeof value === "string" && value.trim().length > 0;
   if (!bank || typeof bank !== "object" || Array.isArray(bank)) return ["Placement bank must be an object"];
   if (!text(bank.revision)) errors.push("Placement revision is required");
-  if (!Array.isArray(bank.skills) || !bank.skills.length || !Array.isArray(bank.questions) || bank.questions.length !== 16) return [...errors, "Placement requires skills and 16 questions"];
+  if (!Array.isArray(bank.skills) || !bank.skills.length || !Array.isArray(bank.questions) || bank.questions.length !== expectedCount) return [...errors, `Placement requires skills and ${expectedCount} questions`];
   const skills = new Set();
   for (const skill of bank.skills) {
     if (!skill || !text(skill.id) || !text(skill.title) || skills.has(skill.id)) errors.push("Invalid or duplicate placement skill");
