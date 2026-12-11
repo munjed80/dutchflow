@@ -607,3 +607,14 @@ em{font-style:normal;color:var(--teal)}
 .writing-prompt,.review-prompt{background:#edf2f8;border-radius:12px;color:#17365d}
 .phrase-card .audio-button{min-height:44px}
 @media(max-width:720px){.lesson-step-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.study-skill-grid{grid-template-columns:1fr}.lesson-step-nav a{font-size:12px}}
+
+/* Six navigation destinations must fit before the mobile breakpoint. */
+@media (min-width:721px) and (max-width:950px){
+  .header-inner{height:auto;min-height:85px;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;padding-block:10px}
+  .main-nav{order:3;flex:0 0 100%;min-width:0;margin:0;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  .main-nav a{min-width:0;padding-inline:8px}
+}
+@media (max-width:720px){
+  .main-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;min-width:0}
+  .main-nav a{min-width:0;padding-inline:4px;text-align:center;overflow-wrap:anywhere}
+}
