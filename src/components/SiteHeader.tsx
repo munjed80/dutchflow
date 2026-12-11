@@ -8,7 +8,7 @@ const links = [
   { href: "/review", label: "المراجعة" },
   { href: "/exams", label: "الامتحانات" },
   { href: "/progress", label: "تقدّمي" },
-  { href: "/account", label: "حسابي" },
+  { href: "/study", label: "مساحتي" },
 ];
 
 export function SiteHeader() {
