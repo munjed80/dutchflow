@@ -98,3 +98,7 @@ The free `/vocabulary` library searches authored lesson vocabulary in Arabic or 
 See `CLAUDE.md` for project continuity and contribution guidance.
 
 See [September editorial review and remaining gaps](docs/A1_REVIEW_2026-09.md).
+
+## Cloudflare guest-only deployment
+
+See [Cloudflare deployment](docs/CLOUDFLARE.md) for the free Workers deployment path. No account, payment or VPS is required.

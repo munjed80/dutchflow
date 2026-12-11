@@ -5,6 +5,7 @@ import nodemailer from "nodemailer";
 import { getDatabase } from "./database";
 
 export function accountsEnabled() {
+  if (process.env.DUTCHFLOW_GUEST_ONLY === "true") return false;
   const { DATABASE_URL, BETTER_AUTH_SECRET, BETTER_AUTH_URL, SMTP_URL, EMAIL_FROM } = process.env;
   if (!DATABASE_URL || !BETTER_AUTH_SECRET || BETTER_AUTH_SECRET.length < 32 || !BETTER_AUTH_URL || !SMTP_URL || !EMAIL_FROM) return false;
   try {

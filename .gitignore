@@ -10,3 +10,7 @@ test-results/
 public/audio/*.tmp
 public/audio/.generation.lock
 src/lib/audio-*.json.*.tmp
+
+.open-next/
+.wrangler/
+.dev.vars*
