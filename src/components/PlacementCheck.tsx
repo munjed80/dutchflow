@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import type { PlacementAnswers, PlacementResult, PublicPlacement } from "@/lib/placement-types";
+import { changeMemory, diagnosticFromResult } from "@/lib/study-memory";
 import { validAnswers } from "@/lib/placement-scoring";
 
 type Phase = "intro" | "questions" | "review" | "result";
@@ -24,6 +25,7 @@ export function PlacementCheck({ assessment, lessons }: {
   const [error, setError] = useState("");
   const [outdated, setOutdated] = useState(false);
   const [submitting, setSubmitting] = useState(false);
+  const [savedDiagnostic, setSavedDiagnostic] = useState(false);
   const [result, setResult] = useState<PlacementResult | null>(null);
   const busy = useRef(false);
   const heading = useRef<HTMLHeadingElement>(null);
@@ -81,7 +83,9 @@ export function PlacementCheck({ assessment, lessons }: {
         return;
       }
       if (!response.ok) throw new Error();
-      setResult(await response.json()); setPhase("result");
+      const graded: PlacementResult = await response.json();
+      setSavedDiagnostic(changeMemory(memory => ({ ...memory, diagnostic: diagnosticFromResult(stage, graded) })));
+      setResult(graded); setPhase("result");
     } catch { setError("تعذّر الحصول على النتيجة. إجاباتك ما زالت هنا؛ تحقّق من الاتصال وأعد المحاولة."); }
     finally { window.clearTimeout(timeout); busy.current = false; setSubmitting(false); }
   }
@@ -94,7 +98,7 @@ export function PlacementCheck({ assessment, lessons }: {
       <p>أجب بحسب ما تعرفه الآن. إن لم تعرف الإجابة، اختر «لا أعرف» بدلاً من التخمين. يمكنك الرجوع لأي سؤال قبل عرض النتيجة.</p>
       <ul className="placement-facts"><li>مفردات وتعبيرات يومية.</li><li>تركيب جمل هولندية بسيطة.</li><li>فهم مواعيد وتعليمات ورسائل قصيرة.</li></ul>
       <p className="placement-note">{limitation}</p>
-      <p className="quiet">نحتفظ بالإجابات في هذا التبويب لتتابع بعد تحديث الصفحة. لا تُضاف النتيجة إلى إنجاز الدروس أو سجل حسابك.</p>
+      <p className="quiet">نحتفظ بالإجابات في هذا التبويب لتتابع بعد تحديث الصفحة. تُحفظ خلاصة آخر تقييم على هذا المتصفح لتخصيص خطة الدراسة، دون تغيير إنجاز الدروس أو سجل حسابك.</p>
       {draft && <p className="resume-note" role="status">لديك إجابات محفوظة عن {Object.keys(draft.answers).length} من {assessment.questions.length} سؤالاً.</p>}
       <div className="placement-actions">
         {draft && <button className="button button-primary" onClick={() => start(true)}>تابع إجاباتي السابقة</button>}
@@ -145,6 +149,8 @@ export function PlacementCheck({ assessment, lessons }: {
         <p className="placement-score"><strong>{result.correct}</strong><span>من {result.total} إجابة صحيحة</span></p>
         {result.unknown > 0 && <p className="quiet">اخترت «لا أعرف» في {result.unknown} من الأسئلة.</p>}
         <p>{result.guidance.description}</p><p className="placement-note">{limitation}</p>
+        <p className="quiet" role="status">{savedDiagnostic ? "حُفظت خلاصة تقييمك في مساحة التعلّم." : "تعذّر حفظ خلاصة التقييم على هذا الجهاز."}</p>
+        <Link className="text-link" href="/study">افتح مساحة التعلّم ←</Link>
         {result.guidance.followUp && <Link className="button button-primary" href="/placement/a2">تابع إلى تقييم A2 ←</Link>}
         {!result.guidance.followUp && result.guidance.nextLevel === "A2" && <Link className="button button-primary" href="/a2">انتقل إلى مسار A2 ←</Link>}
       </div>
