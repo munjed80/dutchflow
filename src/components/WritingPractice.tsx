@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import type { Phrase } from "@/lib/content";
+import { addEvidence, changeMemory } from "@/lib/study-memory";
 import { SaveReviewButton } from "./SaveReviewButton";
 import { compareWriting, MAX_WRITING_LENGTH, normalizeWriting, summarizeWriting, type WritingAttempt, type WritingComparison, type WritingToken } from "@/lib/writing";
 
@@ -62,9 +63,9 @@ export function WritingPractice({ phrases, lessonSlug }: { phrases: Phrase[]; le
     {done ? <section className="panel writing-card writing-summary"><span className="eyebrow">نتيجة المحاولة الأولى</span><h2 ref={heading} tabIndex={-1}>راجعت كتابة جمل الدرس</h2><p className="writing-score">{summary.matches} من {summary.independent} جمل مطابقة دون مساعدة</p><p>أظهرت الصيغة قبل الإجابة في {summary.assisted} من الجمل.</p>
       {summary.independent === 0 && <p>كانت الجولة كلها بمساعدة النص؛ لا توجد نتيجة مستقلة.</p>}
       <SaveReviewButton ids={review.map((phrase) => phrase.id)} />
-      <p className="quiet">التصحيح وإعادة الكتابة يساعدانك على التعلّم، ولا يرفعان نتيجة المحاولة الأولى. هذا التدريب لا يقيس مستواك العام، ولا يغيّر إنجاز الدروس. لا تُحفظ الإجابات؛ تحديث الصفحة يبدأ جولة جديدة.</p>
+      <p className="quiet">التصحيح وإعادة الكتابة يساعدانك على التعلّم، ولا يرفعان نتيجة المحاولة الأولى. هذا التدريب لا يقيس مستواك العام، ولا يغيّر إنجاز الدروس. تُحفظ إحصاءات التدريب محلياً دون نص الإجابات؛ تحديث الصفحة يبدأ جولة جديدة.</p>
       {review.length > 0 && <details className="writing-review"><summary>جمل للمراجعة ({review.length})</summary><ul>{review.map((phrase) => <li key={phrase.id}><p lang="nl" dir="ltr">{phrase.dutch}</p><p>{phrase.arabic}</p></li>)}</ul></details>}
       <div className="writing-actions"><button className="button button-primary" onClick={() => { setAttempts([]); setSession((current) => current + 1); }}>أعد تدريب الكتابة</button><Link className="text-link" href={`/learn/${lessonSlug}`}>عد إلى الدرس ←</Link></div>
-    </section> : <WritingRound key={`${session}-${attempts.length}`} phrase={phrases[attempts.length]} number={attempts.length + 1} total={phrases.length} onNext={(attempt) => setAttempts((current) => [...current, attempt])} />}
+    </section> : <WritingRound key={`${session}-${attempts.length}`} phrase={phrases[attempts.length]} number={attempts.length + 1} total={phrases.length} onNext={(attempt) => {changeMemory(memory=>addEvidence(memory,lessonSlug,"writing",1,Number(!attempt.firstMatches || attempt.assisted)));setAttempts((current) => [...current, attempt]);}} />}
   </div>;
 }

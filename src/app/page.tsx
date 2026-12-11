@@ -39,6 +39,7 @@ export default function HomePage() {
 
     <section className="feature-strip"><div className="shell feature-strip-inner"><span>من الصفر إلى أول محادثة</span><span className="strip-separator" /><span>تعلم من مواقف حقيقية</span><span className="strip-separator" /><span>استمع · افهم · طبّق</span></div></section>
 
+    <section className="shell dashboard-entry"><div><span className="eyebrow">مساحتك الشخصية</span><h2>تعلّم بخطة واضحة</h2><p>تابع إنجازك واختر تدريبك التالي دون حساب.</p></div><Link className="button button-primary" href="/study">افتح مساحة التعلّم ←</Link></section>
     <section className="shell home-discovery" aria-labelledby="tracks-heading">
       <div className="section-heading"><div><span className="eyebrow">اختر مسارك</span><h2 id="tracks-heading">لكل مرحلة طريق واضح.</h2></div><Link className="text-link" href="/placement">لست متأكداً من مستواك؟ ←</Link></div>
       <div className="home-track-grid">{tracks.map((track) => <Link className={`home-track home-track-${track.tone}`} href={track.href} key={track.code}><span className="home-track-code" dir="ltr">{track.code}</span><span className="home-track-count">{track.count}</span><h3>{track.title}</h3><p>{track.description}</p><span className="home-track-link">استكشف المسار <span aria-hidden="true">←</span></span></Link>)}</div>

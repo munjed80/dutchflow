@@ -4,6 +4,7 @@ import { levelHref } from "@/lib/levels";
 import Link from "next/link";
 import { useRef, useState } from "react";
 import type { Lesson } from "@/lib/content";
+import { addEvidence, changeMemory } from "@/lib/study-memory";
 import { useLearning } from "./LearningProvider";
 import { AudioButton } from "@/components/AudioButton";
 import { SaveReviewButton } from "./SaveReviewButton";
@@ -15,6 +16,7 @@ export function LessonPlayer({ lesson, nextLesson }: { lesson: Lesson; nextLesso
   const completed = learning.completedLessons.includes(lesson.slug);
   const [saveFailed, setSaveFailed] = useState(false);
   const [missingAnswers, setMissingAnswers] = useState(false);
+  const recorded = useRef(false);
   const quizRef = useRef<HTMLDivElement>(null);
 
   const correctCount = lesson.questions.filter((q) => answers[q.id] === q.correctIndex).length;
@@ -29,6 +31,7 @@ export function LessonPlayer({ lesson, nextLesson }: { lesson: Lesson; nextLesso
     }
     setMissingAnswers(false);
     setChecked(true);
+    if (!recorded.current) { recorded.current = true; changeMemory(memory=>addEvidence(memory,lesson.slug,"quiz",lesson.questions.length,lesson.questions.length-correctCount)); }
     if (passedCurrentAttempt) {
       setSaveFailed(!(await learning.save([lesson.slug])));
     }
@@ -36,6 +39,7 @@ export function LessonPlayer({ lesson, nextLesson }: { lesson: Lesson; nextLesso
 
   return (
     <>
+      <nav className="lesson-step-nav" aria-label="أقسام الدرس"><a href="#phrases-heading">01 · الجمل</a><a href="#dialogue-heading">02 · الحوار</a><a href="#grammar-heading">03 · القواعد</a><a href="#quiz-heading">04 · الاختبار</a></nav>
       <div className="lesson-intro panel">
         <div className="eyebrow">الموقف الحقيقي</div>
         <p>{lesson.context}</p>

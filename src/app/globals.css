@@ -588,3 +588,33 @@ em{font-style:normal;color:var(--teal)}
 @media(max-width:900px){.home-resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-track{padding:18px}}
 @media(max-width:720px){.home-discovery{padding-block:42px}.home-track-grid,.home-resource-grid{grid-template-columns:1fr;gap:12px}.home-track{min-height:0;padding:20px}.home-resource{padding:16px}.home-track h3{font-size:19px}.home-track-count{margin-block-start:10px}}
 @media(prefers-reduced-motion:reduce){.home-track:hover,.home-resource:hover{transform:none}}
+
+/* Personal study hub */
+.study-dashboard{max-width:1020px;margin:auto;display:grid;gap:24px}.dashboard-welcome,.dashboard-entry{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:32px;background:#fff0e4;border:1px solid #f0c9ad;border-radius:16px}.dashboard-entry{margin-block:36px 0}.dashboard-welcome h1{font-size:clamp(28px,4vw,44px);line-height:1.55;margin:6px 0;color:var(--deep)}.dashboard-welcome p,.dashboard-entry p{margin:0;color:var(--muted)}.dashboard-entry h2{margin:6px 0}.dashboard-welcome .button,.dashboard-entry .button{flex-shrink:0}.dashboard-tracks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.dashboard-track,.dashboard-plan,.dashboard-notice{padding:26px;min-width:0}.dashboard-track-top{display:flex;align-items:center;justify-content:space-between;gap:12px}.dashboard-track h2,.dashboard-plan h2{margin:8px 0;font-size:23px}.dashboard-track p strong{font-size:30px;color:var(--deep)}.dashboard-track .progress-visual{height:9px;background:#e2e6ed;border-radius:20px;overflow:hidden;margin:12px 0 20px}.dashboard-track button[aria-pressed=true]{background:var(--deep);color:#fff}.dashboard-plan ol{list-style:none;padding:0;margin:0}.dashboard-plan li+li{border-top:1px solid var(--line)}.dashboard-plan li a{display:flex;align-items:center;gap:16px;padding:16px 0}.dashboard-task-number{display:grid;place-items:center;flex:0 0 40px;height:40px;border-radius:10px;background:#fff0e4;color:var(--teal);font-weight:700}.dashboard-plan li a>span:nth-child(2){flex:1;min-width:0}.dashboard-plan li small{display:block;color:var(--muted);font-size:12px}.dashboard-shortcuts{display:flex;flex-wrap:wrap;gap:10px}.dashboard-plan .button-secondary,.dashboard-track .button-secondary{border:1px solid var(--line)}
+@media(max-width:720px){.dashboard-welcome,.dashboard-entry{align-items:flex-start;flex-direction:column;padding:22px}.dashboard-tracks{grid-template-columns:1fr}.dashboard-track,.dashboard-plan,.dashboard-notice{padding:20px}.dashboard-shortcuts>a{flex:1 1 160px}}
+
+/* Accessible lesson navigation and consistent practice surfaces. */
+.lesson-step-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-block:0 24px;padding:8px;background:#edf2f8;border-radius:12px}
+.lesson-step-nav a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:8px;color:#17365d;background:#fff;border:1px solid #dce4ef;border-radius:8px;font-size:13px;font-weight:700;text-align:center}
+.lesson-step-nav a:hover,.lesson-step-nav a:focus-visible{border-color:var(--teal);color:var(--teal)}
+.lesson-section h2[id]{scroll-margin-top:100px}
+.study-skill-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
+.study-skill-grid>div{display:grid;gap:7px;padding:14px;background:#f4f6fa;border-radius:9px}
+.study-skill-grid span{font-size:13px;color:var(--muted)}
+.study-skill-grid meter{width:100%;height:12px;accent-color:#c44f0b}
+.listening-card,.writing-card,.review-card{border-radius:16px;border-color:#dce4ef}
+.listening-player{background:#edf2f8;border-radius:12px;border-color:#dce4ef}
+.writing-prompt,.review-prompt{background:#edf2f8;border-radius:12px;color:#17365d}
+.phrase-card .audio-button{min-height:44px}
+@media(max-width:720px){.lesson-step-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.study-skill-grid{grid-template-columns:1fr}.lesson-step-nav a{font-size:12px}}
+
+/* Six navigation destinations must fit before the mobile breakpoint. */
+@media (min-width:721px) and (max-width:950px){
+  .header-inner{height:auto;min-height:85px;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;padding-block:10px}
+  .main-nav{order:3;flex:0 0 100%;min-width:0;margin:0;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  .main-nav a{min-width:0;padding-inline:8px}
+}
+@media (max-width:720px){
+  .main-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;min-width:0}
+  .main-nav a{min-width:0;padding-inline:4px;text-align:center;overflow-wrap:anywhere}
+}
