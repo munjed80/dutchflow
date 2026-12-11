@@ -93,3 +93,21 @@ test("mobile pages fit the viewport, homepage stays concise, and pricing stays h
   await expect(page.getByText("€4.95")).toHaveCount(0);
   expect(errors).toEqual([]);
 });
+
+
+test("homepage exposes all course tracks and skill libraries on desktop and mobile", async ({ page }) => {
+  for (const width of [390, 1280]) {
+    await page.setViewportSize({ width, height: 844 });
+    await page.goto("/");
+    const tracks = page.locator(".home-track");
+    await expect(tracks).toHaveCount(3);
+    for (const href of ["/learn", "/a2", "/knm"]) await expect(tracks.filter({ has: page.locator(".home-track-code") }).and(page.locator(`a[href="${href}"]`))).toBeVisible();
+    const resources = page.locator(".home-resource");
+    await expect(resources).toHaveCount(6);
+    for (const href of ["/reading", "/vocabulary", "/grammar", "/pronunciation", "/scenarios", "/review"]) await expect(resources.and(page.locator(`a[href="${href}"]`))).toBeVisible();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+    await expect(page.getByText("€4.95")).toHaveCount(0);
+  }
+  await page.locator('.home-track[href="/a2"]').click();
+  await expect(page).toHaveURL(/\/a2$/);
+});
