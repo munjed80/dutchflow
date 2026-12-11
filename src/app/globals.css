@@ -618,3 +618,5 @@ em{font-style:normal;color:var(--teal)}
   .main-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;min-width:0}
   .main-nav a{min-width:0;padding-inline:4px;text-align:center;overflow-wrap:anywhere}
 }
+
+.study-duration{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px}.study-duration .button{min-height:44px;padding:8px 14px}.study-duration [aria-pressed=true]{background:var(--deep);color:#fff}.dashboard-plan meter{max-width:100%}
