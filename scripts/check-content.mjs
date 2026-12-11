@@ -19,6 +19,7 @@ const errors = [...validateCourse(a1, "A1"), ...validateCourse(a2, "A2"),
   ...validateScenarios([...a1.scenarios, ...a2.scenarios], lessons, [...a1.units, ...a2.units]),
   ...validateReviewLinks({ ...a1.reviewLinks, ...a2.reviewLinks }, readings, [...a1.practice, ...a2.practice], lessons),
   ...validatePlacement(JSON.parse(await readFile(new URL("../src/data/placement.json", import.meta.url), "utf8")), a1.lessons),
+  ...validatePlacement(JSON.parse(await readFile(new URL("../src/data/placement-a2.json", import.meta.url), "utf8")), a2.lessons, 12),
 ];
 errors.push(...validateRecycling(
   JSON.parse(await readFile(new URL("../src/data/a2-recycling.json", import.meta.url), "utf8")),

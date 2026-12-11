@@ -1,0 +1,199 @@
+{
+  "revision": "start-a2-v1",
+  "skills": [
+    {
+      "id": "vocabulary",
+      "title": "المفردات والتعبيرات"
+    },
+    {
+      "id": "grammar",
+      "title": "تركيب الجملة"
+    },
+    {
+      "id": "reading",
+      "title": "فهم النصوص القصيرة"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a2-past",
+      "skill": "grammar",
+      "prompt": "اختر الصيغة الصحيحة للتحدث عن الأمس.",
+      "passage": "Gisteren ___ ik mijn huiswerk gemaakt.",
+      "options": [
+        "ben",
+        "heb",
+        "had"
+      ],
+      "correctIndex": 1,
+      "explanation": "مع الفعل maken نستخدم hebben في هذا السياق: gisteren heb ik mijn huiswerk gemaakt.",
+      "lessonSlug": "a2-yesterday-and-today",
+      "optionLanguage": "nl"
+    },
+    {
+      "id": "a2-delay",
+      "skill": "vocabulary",
+      "prompt": "ما سبب التأخير؟",
+      "passage": "Ik ben later omdat mijn fiets kapot is.",
+      "options": [
+        "الدراجة معطلة",
+        "الحافلة تأخرت",
+        "نسي موعده"
+      ],
+      "correctIndex": 0,
+      "explanation": "kapot is تعني معطلة، وomdat تقدم السبب.",
+      "lessonSlug": "a2-explaining-a-delay",
+      "optionLanguage": "ar"
+    },
+    {
+      "id": "a2-school",
+      "skill": "reading",
+      "prompt": "ماذا يجب أن يفعل ولي الأمر إذا أراد الحضور؟",
+      "passage": "De ouderavond is donderdag. Deelname is niet verplicht. Wilt u komen? Meld u dan uiterlijk dinsdag aan.",
+      "options": [
+        "الحضور يوم الثلاثاء",
+        "التسجيل في موعد أقصاه الثلاثاء",
+        "الحضور إلزامي الخميس"
+      ],
+      "correctIndex": 1,
+      "explanation": "المشاركة اختيارية، لكن التسجيل مطلوب قبل انتهاء الثلاثاء لمن يريد الحضور.",
+      "lessonSlug": "a2-understanding-school-instructions",
+      "optionLanguage": "ar"
+    },
+    {
+      "id": "a2-because",
+      "skill": "grammar",
+      "prompt": "أكمل الجملة بحيث يكون ترتيب الكلمات صحيحاً.",
+      "passage": "Ik blijf thuis omdat ___.",
+      "options": [
+        "ik ben ziek",
+        "ben ik ziek",
+        "ik ziek ben"
+      ],
+      "correctIndex": 2,
+      "explanation": "في الجملة التابعة بعد omdat يأتي الفعل المصرف في النهاية: ik ziek ben.",
+      "lessonSlug": "a2-explaining-an-appointment-conflict",
+      "optionLanguage": "nl"
+    },
+    {
+      "id": "a2-return",
+      "skill": "vocabulary",
+      "prompt": "ما الذي يطلبه الزبون؟",
+      "passage": "Ik wil dit liever ruilen dan mijn geld terugvragen.",
+      "options": [
+        "استبدال المنتج",
+        "استرداد المال فقط",
+        "شراء منتج إضافي"
+      ],
+      "correctIndex": 0,
+      "explanation": "ruilen تعني الاستبدال، وliever ... dan تعبر عن التفضيل.",
+      "lessonSlug": "a2-asking-about-a-return",
+      "optionLanguage": "ar"
+    },
+    {
+      "id": "a2-repair",
+      "skill": "reading",
+      "prompt": "أي مشكلة لا تزال موجودة؟",
+      "passage": "De monteur heeft de verwarming gerepareerd. Het warme water doet het nog steeds niet. Vrijdag belt hij terug.",
+      "options": [
+        "التدفئة",
+        "الهاتف",
+        "الماء الساخن"
+      ],
+      "correctIndex": 2,
+      "explanation": "nog steeds niet تعني أن المشكلة ما زالت قائمة، وهنا تخص الماء الساخن.",
+      "lessonSlug": "a2-following-up-on-a-repair",
+      "optionLanguage": "ar"
+    },
+    {
+      "id": "a2-comparison",
+      "skill": "grammar",
+      "prompt": "اختر صيغة المقارنة الصحيحة.",
+      "passage": "Deze kamer is ___ dan de keuken.",
+      "options": [
+        "groot",
+        "groter",
+        "grootst"
+      ],
+      "correctIndex": 1,
+      "explanation": "نستخدم groter dan للمقارنة بين شيئين.",
+      "lessonSlug": "a2-comparing-conditions-at-home",
+      "optionLanguage": "nl"
+    },
+    {
+      "id": "a2-deadline",
+      "skill": "vocabulary",
+      "prompt": "ما معنى uiterlijk في هذه الرسالة؟",
+      "passage": "Stuur het formulier uiterlijk maandag op.",
+      "options": [
+        "ابتداءً من الاثنين",
+        "بعد الاثنين",
+        "في موعد أقصاه الاثنين"
+      ],
+      "correctIndex": 2,
+      "explanation": "uiterlijk تحدد آخر موعد مسموح به.",
+      "lessonSlug": "a2-finding-a-reply-deadline",
+      "optionLanguage": "ar"
+    },
+    {
+      "id": "a2-travel",
+      "skill": "reading",
+      "prompt": "من أين يغادر القطار الآن؟",
+      "passage": "De trein naar Utrecht vertrekt niet van spoor 4, maar van spoor 7. De vertrektijd blijft 14.20 uur.",
+      "options": [
+        "الرصيف السابع",
+        "الرصيف الرابع",
+        "الرصيف الرابع عشر"
+      ],
+      "correctIndex": 0,
+      "explanation": "تغير الرصيف إلى 7، بينما بقي وقت المغادرة كما هو.",
+      "lessonSlug": "a2-understanding-travel-announcements",
+      "optionLanguage": "ar"
+    },
+    {
+      "id": "a2-priority",
+      "skill": "vocabulary",
+      "prompt": "ما المهمة التي لم تنته بعد؟",
+      "passage": "De dozen zijn klaar. Alleen de lijst moet nog worden gecontroleerd.",
+      "options": [
+        "تجهيز الصناديق",
+        "مراجعة القائمة",
+        "تسليم الصناديق"
+      ],
+      "correctIndex": 1,
+      "explanation": "moet nog تعني أن المهمة لا تزال مطلوبة.",
+      "lessonSlug": "a2-reporting-task-progress",
+      "optionLanguage": "ar"
+    },
+    {
+      "id": "a2-invitation",
+      "skill": "grammar",
+      "prompt": "اختر الصيغة المناسبة للاعتذار واقتراح بديل.",
+      "passage": "Zaterdag kan ik niet. ___ we zondag afspreken?",
+      "options": [
+        "Zijn",
+        "Hebben",
+        "Kunnen"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kunnen we zondag afspreken? سؤال مناسب لاقتراح موعد بديل.",
+      "lessonSlug": "a2-responding-to-an-invitation",
+      "optionLanguage": "nl"
+    },
+    {
+      "id": "a2-confirmation",
+      "skill": "reading",
+      "prompt": "هل حُجز الموعد الجديد بالفعل؟",
+      "passage": "Wij hebben uw verzoek ontvangen. Er is nog geen afspraak gemaakt. U krijgt binnen twee werkdagen bericht.",
+      "options": [
+        "لا، يجب انتظار الرد",
+        "نعم، بعد يومين",
+        "نعم، الموعد اليوم"
+      ],
+      "correctIndex": 0,
+      "explanation": "استلام الطلب لا يعني تأكيد الموعد؛ الرسالة توضح أنه لم يُحجز بعد.",
+      "lessonSlug": "a2-asking-for-an-appointment-update",
+      "optionLanguage": "ar"
+    }
+  ]
+}

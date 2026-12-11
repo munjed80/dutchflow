@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 };
 export default function PlacementPage() {
   return <div className="shell inner-page placement-page">
-    <div className="page-heading"><span className="eyebrow">خطوتك الأولى · مجاناً</span><h1>من أين تبدأ؟<br /><em>لنجرب معاً.</em></h1><p>أسئلة قصيرة تساعدك على اختيار دروس من مسار A1 تناسب ما تحتاج إلى مراجعته.</p></div>
+    <div className="page-heading"><span className="eyebrow">خطوتك الأولى · مجاناً</span><h1>من أين تبدأ؟<br /><em>لنجرب معاً.</em></h1><p>ابدأ بأسئلة الأساسيات، وإذا كانت نتيجتك قوية انتقل إلى تقييم A2 لتحديد المسار الأنسب.</p></div>
     <PlacementCheck assessment={publicPlacement(placementBank)} lessons={getLessonSummaries().map(({ slug, title }) => ({ slug, title }))} />
   </div>;
 }

@@ -14,7 +14,7 @@ export type PublicPlacement = Omit<PlacementBank, "questions"> & { questions: Pl
 export type PlacementAnswers = Record<string, number | null>;
 export type PlacementResult = {
   revision: string; correct: number; total: number; unknown: number;
-  guidance: { title: string; description: string };
+  guidance: { title: string; description: string; nextLevel?: "A1" | "A2"; followUp?: boolean };
   skills: (PlacementSkill & { correct: number; total: number })[];
   recommendations: { lessonSlug: string; missed: number }[];
   review: { questionId: string; selectedIndex: number | null; correctIndex: number; explanation: string }[];
