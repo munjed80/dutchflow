@@ -13,7 +13,7 @@ test("guest dashboard reflects real progress, level choice and saved review", as
 test("dashboard does not fabricate progress on an unavailable account lookup",async({page})=>{
  await page.route("**/api/progress", route=>route.fulfill({status:503,body:"unavailable"}));
  await page.goto("/study");
- await expect(page.getByRole("alert")).toBeVisible();
+ await expect(page.locator(".dashboard-notice").and(page.getByRole("alert"))).toBeVisible();
  await expect(page.getByRole("progressbar")).toHaveCount(0);
  await expect(page.locator(".dashboard-plan ol")).toHaveCount(0);
 });
