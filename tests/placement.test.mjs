@@ -57,7 +57,7 @@ test("mixed results report each skill and recommend only missed material with de
   assert.deepEqual(result.recommendations.map(({ lessonSlug }) => lessonSlug), ["introductions", "personal-details", "time-and-days"]);
   assert.equal(result.review[0].selectedIndex, 2);
   assert.equal(result.review[0].correctIndex, 0);
-  for (const [count, expected] of [[7, "ابدأ بأساسيات المسار"], [8, "راجع ما يحتاج إلى تثبيت"], [12, "راجع ما يحتاج إلى تثبيت"], [13, "راجع ما يحتاج إلى تثبيت"]]) {
+  for (const [count, expected] of [[7, "ابدأ بأساسيات المسار"], [8, "راجع ما يحتاج إلى تثبيت"], [12, "راجع ما يحتاج إلى تثبيت"], [13, "أساسيات قوية — جرّب تقييم A2"]]) {
     const answers = Object.fromEntries(bank.questions.map((question, index) => [question.id, index < count ? question.correctIndex : null]));
     assert.equal(gradePlacement(bank, answers).guidance.title, expected);
   }
