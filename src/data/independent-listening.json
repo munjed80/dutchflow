@@ -1,0 +1,158 @@
+[
+  {
+    "id": "independent-listening-1",
+    "level": "A1",
+    "lesson": "time-and-days",
+    "transcript": "De winkel gaat om negen uur open en sluit om zes uur.",
+    "prompt": "متى يفتح المتجر؟",
+    "options": [
+      "التاسعة",
+      "السادسة",
+      "الثامنة"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "independent-listening-2",
+    "level": "A1",
+    "lesson": "train-tickets",
+    "transcript": "Ik wil graag een retour naar Utrecht.",
+    "prompt": "ما نوع التذكرة المطلوبة؟",
+    "options": [
+      "ذهاب فقط",
+      "ذهاب وإياب",
+      "اشتراك أسبوعي"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "independent-listening-3",
+    "level": "A1",
+    "lesson": "message-to-school",
+    "transcript": "Mijn dochter is ziek. Ze komt vandaag niet naar school.",
+    "prompt": "لماذا لن تحضر الابنة إلى المدرسة؟",
+    "options": [
+      "لديها عطلة",
+      "تأخرت الحافلة",
+      "هي مريضة"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "independent-listening-4",
+    "level": "A1",
+    "lesson": "groceries-and-quantities",
+    "transcript": "Mag ik twee kilo appels en een liter melk?",
+    "prompt": "ما كمية التفاح المطلوبة؟",
+    "options": [
+      "كيلوغرامان",
+      "كيلوغرام واحد",
+      "ثلاثة كيلوغرامات"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "independent-listening-5",
+    "level": "A1",
+    "lesson": "changing-an-appointment",
+    "transcript": "Uw afspraak is niet op maandag maar op woensdag.",
+    "prompt": "ما يوم الموعد الجديد؟",
+    "options": [
+      "الاثنين",
+      "الأربعاء",
+      "الجمعة"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "independent-listening-6",
+    "level": "A1",
+    "lesson": "directions",
+    "transcript": "Loop rechtdoor en ga bij de tweede straat rechts.",
+    "prompt": "أين يجب أن تنعطف؟",
+    "options": [
+      "في الشارع الأول يساراً",
+      "في الشارع الثاني يساراً",
+      "في الشارع الثاني يميناً"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "independent-listening-7",
+    "level": "A2",
+    "lesson": "a2-explaining-a-delay",
+    "transcript": "Ik ben onderweg, maar door een storing rijdt de trein niet. Ik neem daarom de bus.",
+    "prompt": "كيف سيتابع المتحدث رحلته؟",
+    "options": [
+      "بالحافلة",
+      "بالقطار",
+      "بالدراجة"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "independent-listening-8",
+    "level": "A2",
+    "lesson": "a2-following-up-on-a-repair",
+    "transcript": "De monteur is gisteren geweest. De kraan lekt niet meer, maar de verwarming doet het nog steeds niet.",
+    "prompt": "أي مشكلة لم تُحل؟",
+    "options": [
+      "تسرب الصنبور",
+      "التدفئة",
+      "إغلاق الباب"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "independent-listening-9",
+    "level": "A2",
+    "lesson": "a2-understanding-school-instructions",
+    "transcript": "Wie morgen niet naar de les kan komen, moet dat vóór acht uur doorgeven aan de docent.",
+    "prompt": "متى يجب إبلاغ المدرس بالغياب؟",
+    "options": [
+      "بعد الدرس",
+      "عند الظهر",
+      "قبل الثامنة"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "independent-listening-10",
+    "level": "A2",
+    "lesson": "a2-comparing-products",
+    "transcript": "Deze jas is duurder, maar hij is waterdicht. De andere jas is alleen geschikt voor droog weer.",
+    "prompt": "ما ميزة المعطف الأغلى؟",
+    "options": [
+      "مقاوم للماء",
+      "أخف وزناً",
+      "أكبر مقاساً"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "independent-listening-11",
+    "level": "A2",
+    "lesson": "a2-confirming-a-replacement-appointment",
+    "transcript": "Dinsdag lukt niet meer. Ik heb donderdag om half drie nog een plek vrij. Past dat voor u?",
+    "prompt": "ما الموعد البديل المقترح؟",
+    "options": [
+      "الثلاثاء 14:30",
+      "الخميس 14:30",
+      "الخميس 15:30"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "independent-listening-12",
+    "level": "A2",
+    "lesson": "a2-reporting-task-progress",
+    "transcript": "Ik heb de formulieren ingevuld, maar ik moet de gegevens nog controleren voordat ik ze verstuur.",
+    "prompt": "ماذا بقي قبل الإرسال؟",
+    "options": [
+      "ملء الاستمارات",
+      "طباعة الاستمارات",
+      "التحقق من البيانات"
+    ],
+    "correctIndex": 2
+  }
+]
