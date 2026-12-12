@@ -1,0 +1,118 @@
+[
+  {
+    "id": "independent-writing-1",
+    "level": "A1",
+    "lesson": "introductions",
+    "prompt": "عرّف بنفسك باسم Sara باستخدام Ik heet.",
+    "model": "Ik heet Sara.",
+    "alternatives": []
+  },
+  {
+    "id": "independent-writing-2",
+    "level": "A1",
+    "lesson": "personal-details",
+    "prompt": "اكتب: أنا أسكن في أوتريخت.",
+    "model": "Ik woon in Utrecht.",
+    "alternatives": []
+  },
+  {
+    "id": "independent-writing-3",
+    "level": "A1",
+    "lesson": "cafe-order",
+    "prompt": "اطلب كوباً من الشاي بأدب مستخدماً graag.",
+    "model": "Ik wil graag een kopje thee.",
+    "alternatives": [
+      "Ik wil graag een kop thee."
+    ]
+  },
+  {
+    "id": "independent-writing-4",
+    "level": "A1",
+    "lesson": "daily-routine",
+    "prompt": "اكتب: أبدأ العمل في الساعة الثامنة.",
+    "model": "Ik begin om acht uur met werken.",
+    "alternatives": [
+      "Om acht uur begin ik met werken."
+    ]
+  },
+  {
+    "id": "independent-writing-5",
+    "level": "A1",
+    "lesson": "doctor-appointment",
+    "prompt": "اكتب: أريد حجز موعد.",
+    "model": "Ik wil een afspraak maken.",
+    "alternatives": [
+      "Ik wil graag een afspraak maken."
+    ]
+  },
+  {
+    "id": "independent-writing-6",
+    "level": "A1",
+    "lesson": "message-to-school",
+    "prompt": "اكتب: ابني مريض اليوم.",
+    "model": "Mijn zoon is vandaag ziek.",
+    "alternatives": [
+      "Vandaag is mijn zoon ziek."
+    ]
+  },
+  {
+    "id": "independent-writing-7",
+    "level": "A2",
+    "lesson": "a2-explaining-a-delay",
+    "prompt": "اكتب: سأتأخر لأن الحافلة متأخرة. استخدم omdat.",
+    "model": "Ik kom later omdat de bus te laat is.",
+    "alternatives": [
+      "Omdat de bus te laat is, kom ik later."
+    ]
+  },
+  {
+    "id": "independent-writing-8",
+    "level": "A2",
+    "lesson": "a2-yesterday-and-today",
+    "prompt": "اكتب: ذهبت أمس إلى أمستردام. استخدم الماضي المركب.",
+    "model": "Ik ben gisteren naar Amsterdam gegaan.",
+    "alternatives": [
+      "Gisteren ben ik naar Amsterdam gegaan."
+    ]
+  },
+  {
+    "id": "independent-writing-9",
+    "level": "A2",
+    "lesson": "a2-asking-about-a-return",
+    "prompt": "اكتب: أود استبدال هذا المنتج.",
+    "model": "Ik wil dit product graag omruilen.",
+    "alternatives": [
+      "Ik wil graag dit product omruilen.",
+      "Ik zou dit product graag willen omruilen."
+    ]
+  },
+  {
+    "id": "independent-writing-10",
+    "level": "A2",
+    "lesson": "a2-comparing-conditions-at-home",
+    "prompt": "اكتب: غرفة النوم أهدأ من غرفة المعيشة.",
+    "model": "De slaapkamer is rustiger dan de woonkamer.",
+    "alternatives": []
+  },
+  {
+    "id": "independent-writing-11",
+    "level": "A2",
+    "lesson": "a2-finding-a-reply-deadline",
+    "prompt": "اسأل بأدب: متى يجب أن أرد؟ استخدم reageren.",
+    "model": "Wanneer moet ik reageren?",
+    "alternatives": [
+      "Kunt u mij vertellen wanneer ik moet reageren?"
+    ]
+  },
+  {
+    "id": "independent-writing-12",
+    "level": "A2",
+    "lesson": "a2-responding-to-an-invitation",
+    "prompt": "اكتب: شكراً على الدعوة، لكن للأسف لا أستطيع الحضور.",
+    "model": "Bedankt voor de uitnodiging, maar helaas kan ik niet komen.",
+    "alternatives": [
+      "Dank je voor de uitnodiging, maar helaas kan ik niet komen.",
+      "Dank u voor de uitnodiging, maar ik kan helaas niet komen."
+    ]
+  }
+]
