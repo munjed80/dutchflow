@@ -45,7 +45,7 @@ export function buildDashboard(lessons: StudyLesson[], completed: string[], leve
     if (reviewCount>0) candidates.push(reviewTask);
     if (priority) {
       const lesson=lessons.find(l=>l.slug===priority.lesson)!;
-      candidates.push({title:"تدريب موجّه: "+lesson.title,kind:"targeted",href:"/learn/"+lesson.slug+(priority.skill==="quiz"?"":"/"+priority.skill),minutes:10});
+      candidates.push({title:"تدريب موجّه: "+lesson.title,kind:"targeted",href:"/learn/"+lesson.slug+(priority.skill==="quiz"||priority.skill==="exam"?"":"/"+priority.skill),minutes:10});
     } else if (target && !done.has(target.slug)) candidates.push({title:"راجع: "+target.title,kind:"targeted",href:"/learn/"+target.slug,minutes:target.durationMinutes});
     candidates.push(lessonTask);
     if (!reviewCount) candidates.push(reviewTask);
