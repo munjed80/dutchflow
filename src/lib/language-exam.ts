@@ -6,3 +6,11 @@ export function gradeLanguageExam(questions:LanguageQuestion[],answers:Record<st
  const skills=["vocabulary","grammar","reading"].map(skill=>{const items=questions.filter(q=>q.skill===skill);return {skill,total:items.length,correct:items.filter(q=>answers[q.id]===q.correctIndex).length};});
  return {correct,total:questions.length,skills,missed:questions.filter(q=>answers[q.id]!==q.correctIndex)};
 }
+
+// Each authored form is kept intact for comparable skill coverage and stable review.
+export function languageExamForm(bank: LanguageQuestion[], form: number): LanguageQuestion[] {
+ const count=Math.floor(bank.length/12);
+ if(!count || !Number.isSafeInteger(form) || form<0) return [];
+ const start=(form%count)*12;
+ return bank.slice(start,start+12);
+}
