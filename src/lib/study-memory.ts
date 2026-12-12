@@ -1,7 +1,7 @@
 import type { PlacementResult } from "./placement-types";
 export const STUDY_MEMORY_KEY = "dutchflow-study-memory-v1";
 export type Stage = "A1" | "A2";
-export type Skill = "quiz" | "listening" | "writing";
+export type Skill = "quiz" | "listening" | "writing" | "exam";
 export type Evidence = { lesson: string; skill: Skill; attempts: number; needsPractice: number; recent?: { attempts: number; needsPractice: number }[] };
 export type Diagnostic = { stage: Stage; correct: number; total: number; nextLevel: Stage; followUp: boolean; skills: { title: string; correct: number; total: number }[]; lessons: string[] };
 export type Schedule = { streak: number; due: number };
@@ -16,7 +16,7 @@ export function parseMemory(raw: string | null): StudyMemory {
   const x = JSON.parse(raw);
   if (!x || x.version !== 1 || !Array.isArray(x.evidence) || x.evidence.length > 500 || !x.schedule || typeof x.schedule !== "object" || Array.isArray(x.schedule) || Object.keys(x.schedule).length > 1000) throw Error("Invalid study memory");
   const evidence = x.evidence as Evidence[];
-  if (!evidence.every(e => e && label(e.lesson) && ["quiz","listening","writing"].includes(e.skill) && count(e.attempts) && count(e.needsPractice) && e.needsPractice <= e.attempts && (e.recent === undefined || (Array.isArray(e.recent) && e.recent.length <= 12 && e.recent.length <= e.attempts && e.recent.every(v => v && count(v.attempts) && v.attempts > 0 && count(v.needsPractice) && v.needsPractice <= v.attempts))))) throw Error("Invalid evidence");
+  if (!evidence.every(e => e && label(e.lesson) && ["quiz","listening","writing","exam"].includes(e.skill) && count(e.attempts) && count(e.needsPractice) && e.needsPractice <= e.attempts && (e.recent === undefined || (Array.isArray(e.recent) && e.recent.length <= 12 && e.recent.length <= e.attempts && e.recent.every(v => v && count(v.attempts) && v.attempts > 0 && count(v.needsPractice) && v.needsPractice <= v.attempts))))) throw Error("Invalid evidence");
   const entries = Object.entries(x.schedule);
   if (!entries.every(([id,v]) => label(id) && v && typeof v === "object" && "streak" in v && count(v.streak) && v.streak <= 6 && "due" in v && count(v.due))) throw Error("Invalid schedule");
   const d = x.diagnostic as Diagnostic | undefined;

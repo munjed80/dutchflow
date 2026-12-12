@@ -620,3 +620,5 @@ em{font-style:normal;color:var(--teal)}
 }
 
 .study-duration{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px}.study-duration .button{min-height:44px;padding:8px 14px}.study-duration [aria-pressed=true]{background:var(--deep);color:#fff}.dashboard-plan meter{max-width:100%}
+
+.language-exam-tracks{grid-template-columns:repeat(2,minmax(0,1fr));margin-block:24px}.language-exam-feedback{padding-inline-start:24px}.language-exam-feedback li{padding:16px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.language-exam .placement-actions{flex-wrap:wrap}@media(max-width:720px){.language-exam-tracks{grid-template-columns:1fr}}
