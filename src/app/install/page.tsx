@@ -1,0 +1,3 @@
+import Link from "next/link";
+export const metadata={title:"تثبيت DutchFlow"};
+export default function InstallPage(){return <div className="shell inner-page"><div className="page-heading"><h1>ثبّت DutchFlow على جهازك</h1><p>من دون متجر تطبيقات أو حساب.</p></div><section className="panel placement-card"><h2>iPhone وiPad</h2><p>افتح الموقع في Safari، واضغط المشاركة ثم إضافة إلى الشاشة الرئيسية.</p><h2>Android وChrome</h2><p>افتح قائمة المتصفح واختر تثبيت التطبيق أو إضافة إلى الشاشة الرئيسية إذا ظهر الخيار.</p><h2>دون اتصال</h2><p>تتوفر شاشة بديلة عند انقطاع الإنترنت. الدروس والاختبارات تحتاج اتصالاً في هذه النسخة. تبقى بيانات التعلم محفوظة محلياً.</p><Link className="button button-primary" href="/">العودة للرئيسية</Link></section></div>;}
