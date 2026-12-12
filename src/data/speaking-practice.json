@@ -1,0 +1,98 @@
+[
+  {
+    "level": "A1",
+    "id": "speak-1",
+    "title": "التعارف",
+    "prompt": "عرّف بنفسك واذكر مكان سكنك.",
+    "model": "Ik heet Sara. Ik woon in Alkmaar.",
+    "checks": [
+      "ذكرت اسمي",
+      "ذكرت مكان سكني"
+    ],
+    "lesson": "introductions"
+  },
+  {
+    "level": "A1",
+    "id": "speak-2",
+    "title": "في المتجر",
+    "prompt": "اسأل عن سعر هذا المعطف ثم اطلب إيصالاً.",
+    "model": "Hoeveel kost deze jas? Mag ik een bonnetje?",
+    "checks": [
+      "سألت عن السعر",
+      "طلبت إيصالاً"
+    ],
+    "lesson": "at-the-shop"
+  },
+  {
+    "level": "A1",
+    "id": "speak-3",
+    "title": "موعد",
+    "prompt": "اطلب موعداً يوم الخميس صباحاً.",
+    "model": "Ik wil graag een afspraak maken op donderdagochtend.",
+    "checks": [
+      "طلبت موعداً",
+      "حددت اليوم والفترة"
+    ],
+    "lesson": "doctor-appointment"
+  },
+  {
+    "level": "A1",
+    "id": "speak-4",
+    "title": "السؤال عن الطريق",
+    "prompt": "اسأل أين تقع المحطة وكيف تصل إليها.",
+    "model": "Waar is het station? Hoe kom ik daar?",
+    "checks": [
+      "سألت عن المكان",
+      "سألت عن الطريق"
+    ],
+    "lesson": "directions"
+  },
+  {
+    "level": "A2",
+    "id": "speak-5",
+    "title": "التأخير",
+    "prompt": "أبلغ زميلك أنك ستتأخر واشرح السبب.",
+    "model": "Ik kom wat later omdat de trein vertraging heeft.",
+    "checks": [
+      "أبلغت عن التأخير",
+      "ذكرت السبب"
+    ],
+    "lesson": "a2-explaining-a-delay"
+  },
+  {
+    "level": "A2",
+    "id": "speak-6",
+    "title": "الصيانة",
+    "prompt": "اشرح أن التدفئة لا تعمل واطلب زيارة فني.",
+    "model": "De verwarming werkt niet. Kunt u een monteur sturen?",
+    "checks": [
+      "وصفت المشكلة",
+      "طلبت حلاً"
+    ],
+    "lesson": "a2-arranging-a-repair-visit"
+  },
+  {
+    "level": "A2",
+    "id": "speak-7",
+    "title": "تغيير موعد",
+    "prompt": "اعتذر عن موعد الثلاثاء واقترح الخميس.",
+    "model": "Dinsdag kan ik helaas niet. Zou donderdag mogelijk zijn?",
+    "checks": [
+      "اعتذرت",
+      "اقترحت بديلاً"
+    ],
+    "lesson": "a2-comparing-appointment-options"
+  },
+  {
+    "level": "A2",
+    "id": "speak-8",
+    "title": "دعوة",
+    "prompt": "اشكر صديقك على الدعوة واقترح لقاءً آخر.",
+    "model": "Bedankt voor de uitnodiging. Zullen we volgende week afspreken?",
+    "checks": [
+      "شكرت الصديق",
+      "اقترحت لقاءً آخر"
+    ],
+    "lesson": "a2-responding-to-an-invitation"
+  }
+]

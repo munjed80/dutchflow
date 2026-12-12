@@ -1,0 +1,62 @@
+[
+  {
+    "id": "b1-opinion",
+    "title": "التعبير عن الرأي",
+    "text": "Ik vind dat de gemeente meer fietspaden moet aanleggen. Daardoor kunnen mensen veiliger naar hun werk fietsen. Toch begrijp ik dat zulke projecten geld kosten.",
+    "translation": "أرى أن على البلدية إنشاء المزيد من مسارات الدراجات. وبذلك يستطيع الناس الذهاب إلى العمل بالدراجة بأمان أكبر. ومع ذلك أتفهم أن هذه المشاريع تكلف المال.",
+    "rule": "بعد dat يأتي الفعل المصرف في نهاية الجملة التابعة. Daardoor تربط السبب بالنتيجة، وtoch تقدم فكرة مخالفة للتوقع.",
+    "prompt": "لماذا يريد المتحدث المزيد من مسارات الدراجات؟",
+    "options": [
+      "لزيادة أمان التنقل",
+      "لتقليل عدد المدارس",
+      "لزيادة أسعار الدراجات"
+    ],
+    "correctIndex": 0,
+    "task": "عبّر عن رأيك في وسائل النقل مستخدماً Ik vind dat."
+  },
+  {
+    "id": "b1-work",
+    "title": "حل مشكلة في العمل",
+    "text": "Hoewel we op tijd zijn begonnen, is de bestelling nog niet klaar. Een collega is ziek geworden. Daarom stel ik voor dat we de taken opnieuw verdelen.",
+    "translation": "رغم أننا بدأنا في الوقت المحدد، لم تجهز الطلبية بعد. مرض أحد الزملاء. لذلك أقترح أن نعيد توزيع المهام.",
+    "rule": "Hoewel تقدم جملة تنازلية، وdaarom تقدم نتيجة مع تقديم الفعل المصرف على الفاعل.",
+    "prompt": "ما الحل الذي يقترحه المتحدث؟",
+    "options": [
+      "إلغاء الطلبية",
+      "إعادة توزيع المهام",
+      "العمل دون زملاء"
+    ],
+    "correctIndex": 1,
+    "task": "اقترح حلاً لمشكلة في العمل واذكر السبب."
+  },
+  {
+    "id": "b1-formal",
+    "title": "المراسلات الرسمية",
+    "text": "Geachte heer of mevrouw, vorige week heb ik een aanvraag ingediend. Tot nu toe heb ik geen reactie ontvangen. Kunt u mij laten weten wanneer ik een antwoord kan verwachten?",
+    "translation": "السيد أو السيدة المحترمة، قدمت طلباً الأسبوع الماضي. لم أتلق رداً حتى الآن. هل يمكنكم إخباري بمتى أتوقع الحصول على جواب؟",
+    "rule": "في السؤال غير المباشر wanneer ik een antwoord kan verwachten يأتي تركيب الأفعال في نهاية الجملة التابعة.",
+    "prompt": "ما غرض الرسالة؟",
+    "options": [
+      "سحب الطلب",
+      "تقديم شكوى عن فاتورة",
+      "الاستفسار عن موعد الرد"
+    ],
+    "correctIndex": 2,
+    "task": "اكتب رسالة متابعة قصيرة ومهذبة عن طلب سابق."
+  },
+  {
+    "id": "b1-story",
+    "title": "سرد تجربة شخصية",
+    "text": "Toen ik voor het eerst in Nederland met de trein reisde, stapte ik in de verkeerde trein. Gelukkig hielp een reiziger mij. Sindsdien controleer ik altijd de bestemming voordat ik instap.",
+    "translation": "عندما سافرت بالقطار لأول مرة في هولندا، ركبت القطار الخطأ. لحسن الحظ ساعدني أحد المسافرين. منذ ذلك الحين أتحقق دائماً من الوجهة قبل الركوب.",
+    "rule": "Toen تستخدم لحدث أو فترة محددة في الماضي، وvoordat تربط حدثين زمنياً.",
+    "prompt": "ما العادة التي اكتسبها المتحدث؟",
+    "options": [
+      "يتحقق من الوجهة قبل الركوب",
+      "يسافر دائماً بالسيارة",
+      "يشتري تذكرتين"
+    ],
+    "correctIndex": 0,
+    "task": "احك عن تجربة تعلمت منها شيئاً باستخدام toen وsindsdien."
+  }
+]
