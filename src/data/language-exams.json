@@ -94,12 +94,12 @@
     "level": "A1",
     "lesson": "cafe-order",
     "skill": "grammar",
-    "prompt": "اختر صيغة الجمع الصحيحة.",
+    "prompt": "اختر جمع kopje لإكمال طلب قهوتين.",
     "passage": "Twee ___, alstublieft.",
     "options": [
       "kopjes koffie",
       "kopje koffie",
-      "kop koffie"
+      "kopjes koffies"
     ],
     "correctIndex": 0,
     "explanation": "بعد twee نستخدم صيغة الجمع kopjes هنا."
