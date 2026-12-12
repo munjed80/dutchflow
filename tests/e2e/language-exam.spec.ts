@@ -4,7 +4,7 @@ test("free language practice allows review and correction without marking lesson
  await page.setViewportSize({width:320,height:844});
  await page.goto("/exams");
  await page.locator('a[href="/exams/language/a2"]').click();
- const items=bank.filter(q=>q.level==="A2");
+ const items=bank.filter(q=>q.level==="A2").slice(0,12);
  for(let i=0;i<items.length;i++){
   await expect(page.getByRole("heading",{name:`السؤال ${i+1} من 12`,exact:true})).toBeVisible();
   await page.getByRole("radio").nth(i===0?1:items[i].correctIndex).check();
@@ -20,6 +20,8 @@ test("free language practice allows review and correction without marking lesson
  expect(evidence.find((e:{lesson:string})=>e.lesson==="a2-yesterday-and-today")).toMatchObject({attempts:1,needsPractice:1,skill:"exam"});
  await page.getByRole("button",{name:"أعد التدريب"}).click();
  await expect(page.getByRole("button",{name:"السؤال التالي",exact:true})).toBeDisabled();
+ await expect(page.getByText("النموذج 2 من 2",{exact:true})).toBeVisible();
+ await expect(page.locator(".placement-passage")).toHaveText("Ik heb gisteren mijn moeder ___.");
 });
 
 test("language exam evidence appears in adaptive study without invalid routes",async({page})=>{
