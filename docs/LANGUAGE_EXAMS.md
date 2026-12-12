@@ -1,0 +1,3 @@
+# Free language practice
+
+Two independent 12-item practice sets (A1 and A2) cover vocabulary, grammar and reading. Learners can move back, review responses, receive per-skill scores and follow explanations to existing lessons. No fee, account, timer, server grading or new infrastructure. Answers are intentionally available in the client bundle for informal practice; no certification or official Inburgering equivalence is claimed. Listening, speaking and writing are not measured. Attempts are ephemeral and do not mark lessons complete or update the adaptive study memory. New items require Dutch/Arabic editorial review before treating them as validated assessment content.
