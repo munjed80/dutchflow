@@ -4,7 +4,7 @@
     "level": "A1",
     "lesson": "introductions",
     "skill": "vocabulary",
-    "prompt": "ما الرد المناسب عند التعارف؟",
+    "prompt": "ما معنى عبارة التعارف؟",
     "passage": "Aangenaam!",
     "options": [
       "سررت بلقائك",
@@ -99,7 +99,7 @@
     "options": [
       "kopjes koffie",
       "kopje koffie",
-      "kopjes koffies"
+      "kopje koffies"
     ],
     "correctIndex": 0,
     "explanation": "بعد twee نستخدم صيغة الجمع kopjes هنا."
@@ -154,7 +154,7 @@
     "level": "A1",
     "lesson": "municipal-appointment",
     "skill": "reading",
-    "prompt": "ماذا ينبغي أن تفعل قبل الموعد؟",
+    "prompt": "ما الذي يجب أن تحضره إلى الموعد؟",
     "passage": "Kom om 9.00 uur. Neem uw paspoort mee.",
     "options": [
       "أرسل جواز السفر بالبريد",
@@ -202,7 +202,7 @@
     "prompt": "أكمل الجملة.",
     "passage": "Ik bel je omdat ik ___.",
     "options": [
-      "ben vertraagd vandaag",
+      "vandaag heb vertraging",
       "vandaag vertraging heb",
       "heb vandaag vertraging"
     ],
@@ -358,5 +358,365 @@
     ],
     "correctIndex": 2,
     "explanation": "في الجملة التابعة بعد dat يأتي الفعل في النهاية."
+  },
+  {
+    "id": "language-25",
+    "level": "A1",
+    "lesson": "introductions",
+    "skill": "vocabulary",
+    "prompt": "ما معنى التحية؟",
+    "passage": "Tot morgen!",
+    "options": [
+      "إلى الغد",
+      "صباح الخير",
+      "شكراً"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tot morgen تعني إلى الغد."
+  },
+  {
+    "id": "language-26",
+    "level": "A1",
+    "lesson": "personal-details",
+    "skill": "grammar",
+    "prompt": "اختر الضمير المناسب.",
+    "passage": "___ woont in Breda. (هي)",
+    "options": [
+      "Ik",
+      "Zij",
+      "Wij"
+    ],
+    "correctIndex": 1,
+    "explanation": "Zij تعني هي، ويأتي معها woont."
+  },
+  {
+    "id": "language-27",
+    "level": "A1",
+    "lesson": "numbers-and-age",
+    "skill": "vocabulary",
+    "prompt": "ما العدد المذكور؟",
+    "passage": "Zevenenveertig",
+    "options": [
+      "74",
+      "40",
+      "47"
+    ],
+    "correctIndex": 2,
+    "explanation": "zevenenveertig تعني 47."
+  },
+  {
+    "id": "language-28",
+    "level": "A1",
+    "lesson": "time-and-days",
+    "skill": "reading",
+    "prompt": "متى يبدأ الدرس؟",
+    "passage": "De les begint om 13.00 uur en eindigt om 15.00 uur.",
+    "options": [
+      "الواحدة ظهراً",
+      "الثالثة ظهراً",
+      "الثامنة صباحاً"
+    ],
+    "correctIndex": 0,
+    "explanation": "begint تعني يبدأ."
+  },
+  {
+    "id": "language-29",
+    "level": "A1",
+    "lesson": "daily-routine",
+    "skill": "grammar",
+    "prompt": "أكمل الجملة.",
+    "passage": "Ik ___ elke ochtend om zeven uur op.",
+    "options": [
+      "staat",
+      "sta",
+      "staan"
+    ],
+    "correctIndex": 1,
+    "explanation": "مع ik نستخدم sta، والفعل opstaan ينفصل."
+  },
+  {
+    "id": "language-30",
+    "level": "A1",
+    "lesson": "at-the-shop",
+    "skill": "vocabulary",
+    "prompt": "ماذا يسأل الزبون؟",
+    "passage": "Hoeveel kost dit?",
+    "options": [
+      "أين المنتج؟",
+      "هل المتجر مفتوح؟",
+      "كم ثمن هذا؟"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hoeveel kost dit سؤال عن السعر."
+  },
+  {
+    "id": "language-31",
+    "level": "A1",
+    "lesson": "cafe-order",
+    "skill": "grammar",
+    "prompt": "اختر أداة التعريف الصحيحة لكلمة water.",
+    "passage": "___ water is koud.",
+    "options": [
+      "Het",
+      "De",
+      "Een"
+    ],
+    "correctIndex": 0,
+    "explanation": "water اسم يأخذ het عند التعريف."
+  },
+  {
+    "id": "language-32",
+    "level": "A1",
+    "lesson": "directions",
+    "skill": "reading",
+    "prompt": "إلى أين تتجه بعد الجسر؟",
+    "passage": "Ga over de brug en sla linksaf.",
+    "options": [
+      "يميناً",
+      "يساراً",
+      "عد إلى الخلف"
+    ],
+    "correctIndex": 1,
+    "explanation": "sla linksaf تعني انعطف يساراً."
+  },
+  {
+    "id": "language-33",
+    "level": "A1",
+    "lesson": "public-transport",
+    "skill": "vocabulary",
+    "prompt": "ماذا تعني العبارة؟",
+    "passage": "Een enkele reis",
+    "options": [
+      "اشتراك شهري",
+      "رحلة ذهاب وإياب",
+      "رحلة ذهاب فقط"
+    ],
+    "correctIndex": 2,
+    "explanation": "enkele reis تعني رحلة باتجاه واحد."
+  },
+  {
+    "id": "language-34",
+    "level": "A1",
+    "lesson": "home-and-address",
+    "skill": "grammar",
+    "prompt": "اختر النفي المناسب للاسم النكرة.",
+    "passage": "Ik heb ___ balkon.",
+    "options": [
+      "geen",
+      "niet",
+      "nee"
+    ],
+    "correctIndex": 0,
+    "explanation": "geen تنفي الاسم النكرة."
+  },
+  {
+    "id": "language-35",
+    "level": "A1",
+    "lesson": "municipal-appointment",
+    "skill": "reading",
+    "prompt": "ما يوم الموعد؟",
+    "passage": "Uw afspraak is op donderdag om half tien.",
+    "options": [
+      "الثلاثاء",
+      "الخميس",
+      "الجمعة"
+    ],
+    "correctIndex": 1,
+    "explanation": "donderdag تعني الخميس."
+  },
+  {
+    "id": "language-36",
+    "level": "A1",
+    "lesson": "letters-and-messages",
+    "skill": "reading",
+    "prompt": "ما المطلوب من المستلم؟",
+    "passage": "Bel ons vóór vrijdag terug.",
+    "options": [
+      "زيارة المكتب",
+      "إرسال رسالة",
+      "معاودة الاتصال قبل الجمعة"
+    ],
+    "correctIndex": 2,
+    "explanation": "terugbellen تعني معاودة الاتصال."
+  },
+  {
+    "id": "language-37",
+    "level": "A2",
+    "lesson": "a2-yesterday-and-today",
+    "skill": "grammar",
+    "prompt": "أكمل الجملة بالماضي التام.",
+    "passage": "Ik heb gisteren mijn moeder ___.",
+    "options": [
+      "gebeld",
+      "bellen",
+      "gebelt"
+    ],
+    "correctIndex": 0,
+    "explanation": "اسم المفعول من bellen هو gebeld."
+  },
+  {
+    "id": "language-38",
+    "level": "A2",
+    "lesson": "a2-explaining-a-delay",
+    "skill": "grammar",
+    "prompt": "اختر ترتيب الجملة الصحيح.",
+    "passage": "Omdat de bus te laat was, ___.",
+    "options": [
+      "ik kwam later",
+      "kwam ik later",
+      "ik later kwam"
+    ],
+    "correctIndex": 1,
+    "explanation": "بعد الجملة التابعة المقدمة يأتي فعل الجملة الرئيسية قبل الفاعل."
+  },
+  {
+    "id": "language-39",
+    "level": "A2",
+    "lesson": "a2-understanding-school-instructions",
+    "skill": "reading",
+    "prompt": "متى يحتاج الطالب إلى إبلاغ المدرسة؟",
+    "passage": "Bent u ziek? Meld dit vóór het begin van de les bij de administratie.",
+    "options": [
+      "بعد انتهاء الدرس",
+      "عند استلام الشهادة",
+      "قبل بداية الدرس"
+    ],
+    "correctIndex": 2,
+    "explanation": "vóór het begin تعني قبل البداية."
+  },
+  {
+    "id": "language-40",
+    "level": "A2",
+    "lesson": "a2-asking-about-a-return",
+    "skill": "vocabulary",
+    "prompt": "ما الذي يطلبه الزبون؟",
+    "passage": "Ik wil mijn geld terug.",
+    "options": [
+      "استرداد المال",
+      "قسيمة شراء",
+      "توصيل المنتج"
+    ],
+    "correctIndex": 0,
+    "explanation": "geld terug تعني استرداد المال."
+  },
+  {
+    "id": "language-41",
+    "level": "A2",
+    "lesson": "a2-comparing-conditions-at-home",
+    "skill": "grammar",
+    "prompt": "اختر صيغة التفضيل.",
+    "passage": "Van de drie kamers is deze het ___.",
+    "options": [
+      "groter",
+      "grootst",
+      "grote"
+    ],
+    "correctIndex": 1,
+    "explanation": "het grootst هي صيغة التفضيل العليا."
+  },
+  {
+    "id": "language-42",
+    "level": "A2",
+    "lesson": "a2-following-up-on-a-repair",
+    "skill": "reading",
+    "prompt": "متى سيعود الفني؟",
+    "passage": "Het probleem is nog niet opgelost. De monteur komt volgende week opnieuw langs.",
+    "options": [
+      "اليوم",
+      "غداً",
+      "الأسبوع القادم"
+    ],
+    "correctIndex": 2,
+    "explanation": "volgende week تعني الأسبوع القادم."
+  },
+  {
+    "id": "language-43",
+    "level": "A2",
+    "lesson": "a2-finding-a-reply-deadline",
+    "skill": "vocabulary",
+    "prompt": "ما معنى العبارة؟",
+    "passage": "Zo spoedig mogelijk",
+    "options": [
+      "في أقرب وقت ممكن",
+      "في نهاية الشهر",
+      "عند انتهاء العمل"
+    ],
+    "correctIndex": 0,
+    "explanation": "zo spoedig mogelijk تعني بأسرع وقت ممكن."
+  },
+  {
+    "id": "language-44",
+    "level": "A2",
+    "lesson": "a2-understanding-travel-announcements",
+    "skill": "reading",
+    "prompt": "ما المطلوب من المسافرين إلى روتردام؟",
+    "passage": "De trein naar Rotterdam rijdt niet. Reizigers kunnen de vervangende bus nemen.",
+    "options": [
+      "انتظار القطار نفسه",
+      "استقلال الحافلة البديلة",
+      "السفر إلى أمستردام"
+    ],
+    "correctIndex": 1,
+    "explanation": "vervangende bus تعني الحافلة البديلة."
+  },
+  {
+    "id": "language-45",
+    "level": "A2",
+    "lesson": "a2-reporting-task-progress",
+    "skill": "grammar",
+    "prompt": "أكمل الجملة.",
+    "passage": "We hebben de bestelling nog niet ___.",
+    "options": [
+      "verwerken",
+      "geverwerkt",
+      "verwerkt"
+    ],
+    "correctIndex": 2,
+    "explanation": "الأفعال ذات السابقة ver- لا تأخذ ge- في اسم المفعول."
+  },
+  {
+    "id": "language-46",
+    "level": "A2",
+    "lesson": "a2-responding-to-an-invitation",
+    "skill": "vocabulary",
+    "prompt": "ما معنى الرد؟",
+    "passage": "Ik laat het je nog weten.",
+    "options": [
+      "سأخبرك لاحقاً",
+      "لقد وافقت",
+      "لن أتصل بك"
+    ],
+    "correctIndex": 0,
+    "explanation": "laat het je weten تعني سأطلعك على الأمر."
+  },
+  {
+    "id": "language-47",
+    "level": "A2",
+    "lesson": "a2-asking-for-an-appointment-update",
+    "skill": "reading",
+    "prompt": "ماذا تفعل إذا لم يصلك رد؟",
+    "passage": "Heeft u na vijf werkdagen nog niets gehoord? Neem dan telefonisch contact met ons op.",
+    "options": [
+      "ألغ الطلب",
+      "اتصل هاتفياً",
+      "احضر دون موعد"
+    ],
+    "correctIndex": 1,
+    "explanation": "telefonisch contact opnemen تعني التواصل هاتفياً."
+  },
+  {
+    "id": "language-48",
+    "level": "A2",
+    "lesson": "a2-disagreeing-politely",
+    "skill": "grammar",
+    "prompt": "اختر الجملة الصحيحة.",
+    "passage": "",
+    "options": [
+      "Ik begrijp wat bedoel je.",
+      "Ik begrijp wat je bedoelen.",
+      "Ik begrijp wat je bedoelt."
+    ],
+    "correctIndex": 2,
+    "explanation": "في السؤال غير المباشر يأتي الفعل المصرف في النهاية."
   }
 ]
