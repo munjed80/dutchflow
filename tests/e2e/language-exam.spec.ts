@@ -15,6 +15,17 @@ test("free language practice allows review and correction without marking lesson
  await expect(page.locator(".placement-score strong")).toHaveText("11");
  await expect(page.locator(".language-exam-feedback a")).toHaveAttribute("href","/learn/a2-yesterday-and-today");
  expect(await page.evaluate(()=>localStorage.getItem("dutchflow-progress-v1"))).toBeNull();
+ const evidence=await page.evaluate(()=>JSON.parse(localStorage.getItem("dutchflow-study-memory-v1")!).evidence);
+ expect(evidence.filter((e:{skill:string})=>e.skill==="exam")).toHaveLength(12);
+ expect(evidence.find((e:{lesson:string})=>e.lesson==="a2-yesterday-and-today")).toMatchObject({attempts:1,needsPractice:1,skill:"exam"});
  await page.getByRole("button",{name:"أعد التدريب"}).click();
  await expect(page.getByRole("button",{name:"السؤال التالي",exact:true})).toBeDisabled();
+});
+
+test("language exam evidence appears in adaptive study without invalid routes",async({page})=>{
+ await page.addInitScript(()=>localStorage.setItem("dutchflow-study-memory-v1",JSON.stringify({version:1,evidence:[{lesson:"a2-yesterday-and-today",skill:"exam",attempts:1,needsPractice:1}],schedule:{}})));
+ await page.goto("/study");
+ await page.getByRole("button",{name:"اختر A2"}).click();
+ await expect(page.getByText("تدريب اللغة · 1 من 1 تحتاج تدريباً (سجل سابق)")).toBeVisible();
+ await expect(page.locator(".dashboard-plan ol a").first()).toHaveAttribute("href","/learn/a2-yesterday-and-today");
 });
