@@ -1,4 +1,4 @@
-const CACHE = "dutchflow-offline-v2";
+const CACHE = "dutchflow-offline-v3";
 const SHELL = ["/offline.html", "/offline-reader.html", "/app-icon.svg"];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL)));
