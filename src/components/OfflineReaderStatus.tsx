@@ -4,7 +4,7 @@ export function OfflineReaderStatus(){
  const [status,setStatus]=useState<"checking"|"ready"|"unavailable">("checking");
  useEffect(()=>{
   let active=true;
-  async function check(){try{const registration=await navigator.serviceWorker.getRegistration("/");const cached=await caches.match("/offline-reader.html",{cacheName:"dutchflow-offline-v2"});if(active)setStatus(registration?.active&&cached?"ready":"unavailable");}catch{if(active)setStatus("unavailable");}}
+  async function check(){try{const registration=await navigator.serviceWorker.getRegistration("/");const cached=await caches.match("/offline-reader.html",{cacheName:"dutchflow-offline-v3"});if(active)setStatus(registration?.active&&cached?"ready":"unavailable");}catch{if(active)setStatus("unavailable");}}
   if(!("serviceWorker" in navigator)||!("caches" in window)){setStatus("unavailable");return;}
   void check();navigator.serviceWorker.addEventListener("controllerchange",check);window.addEventListener("focus",check);
   const timer=window.setInterval(check,2000);
