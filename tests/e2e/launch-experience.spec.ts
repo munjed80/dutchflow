@@ -3,12 +3,15 @@ test("theme persists across navigation and follows system preference",async({pag
  await page.emulateMedia({colorScheme:"dark"});
  await page.goto("/");
  await expect(page.locator("html")).toHaveAttribute("data-theme","dark");
+ expect(await page.evaluate(()=>localStorage.getItem("dutchflow-theme"))).toBeNull();
  await page.getByLabel("مظهر الموقع").selectOption("light");
  await expect(page.locator("html")).toHaveAttribute("data-theme","light");
  await page.reload();
  await expect(page.getByLabel("مظهر الموقع")).toHaveValue("light");
+ expect(await page.evaluate(()=>localStorage.getItem("dutchflow-theme"))).toBe("light");
  await page.getByLabel("مظهر الموقع").selectOption("system");
  await expect(page.locator("html")).toHaveAttribute("data-theme","dark");
+ expect(await page.evaluate(()=>localStorage.getItem("dutchflow-theme"))).toBeNull();
 });
 test("B1 introduction is discoverable without claiming complete curriculum",async({page})=>{
  await page.setViewportSize({width:320,height:844});
