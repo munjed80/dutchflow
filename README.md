@@ -1,6 +1,6 @@
 # DutchFlow
 
-An Arabic-first Dutch learning website built with Next.js and TypeScript. The long-term model is free lessons and optional full practice-exam attempts at **€4.95 each**. DutchFlow is independent and does not issue official Dutch-language certificates.
+An Arabic-first Dutch learning website built with Next.js and TypeScript. The entire public learning experience and practice exams are free, without mandatory registration or checkout. DutchFlow is independent and does not issue official Dutch-language certificates.
 
 Eight A2 units are now available as an authored preview: forty-eight lessons on recent activities, work coordination, housing/services, appointments/follow-up, shopping/choices, school/local messages, travel/plans, and social experiences/invitations, plus reading, listening, writing and guided interaction. Use the level links on `/learn` or open `/a2`. A1 and A2 progress have separate totals; existing A1 URLs and progress are preserved. All 48 lessons include contextual language depth. Eight new linked readings, guided conversations and retrieval sets extend communication beyond rescheduling. Earlier coverage/editorial audits and the new internal expansion review are documented; real recorded audio, independent review and learner observation remain pending. See [the current A2 inventory and communication expansion](docs/A2_COMMUNICATION_EXPANSION.md).
 
@@ -36,7 +36,7 @@ Open `http://localhost:3000`.
 - Device speech synthesis for Dutch listening, with normal and slower playback. Playback requires an available Dutch device voice when a stored MP3 is absent; it reports errors instead of selecting an unrelated language. Device voice quality and availability vary; this is a temporary fallback until recorded audio is generated.
 - Guest progress stays in the current browser. Optional email-link accounts store progress in PostgreSQL across devices. The account page offers explicit import of existing guest completions; account data is never copied into guest storage. Failed cloud saves show a retry action. See [account setup](docs/ACCOUNTS.md) to enable this feature.
 - A free 16-question starting-point check at `/placement`, with server grading, corrections, a breakdown across vocabulary/sentence structure/reading, and up to three lesson recommendations. Answers can be resumed in the same browser tab; no account or database is required. This is not a validated CEFR placement test. See [starting-point check details](docs/PLACEMENT.md).
-- Three free example exam questions and a clearly labelled **€4.95** future full-exam offer. Payment and full paid exams are **not enabled**. No money is collected.
+- Free independent practice exams for A1/A2, with two forms per level, listening and constrained writing assessments, and self-guided speaking. Results contribute to local adaptive recommendations; no payment or official certification.
 
 The A1 lesson content lives in `src/data/lessons.json`, and ordered modules live in `src/data/modules.json`; A2 uses separate `a2-*.json` banks. Each phrase has a globally unique ID; the audio script and playback manifest use those IDs. The authored A1 scope and internal editorial passes are complete; recorded release and independent educator/learner validation remain open. See [content authoring guidance](docs/CONTENT_AUTHORING.md) before adding or reordering lessons.
 
@@ -83,13 +83,9 @@ npm run audio:check
 
 Follow [generation, review and release instructions](docs/AUDIO_PRODUCTION.md). The strict recorded-audio release check (`npm run audio:check -- --require-complete`) intentionally fails until the whole bank is generated and reviewed.
 
-## Roadmap
+## Release scope
 
-1. Review and complete the A1 units using [the curriculum readiness gates](docs/A1_CURRICULUM.md). The PR #21 enrichment editorial review is complete; see [the review ledger](docs/A1_ENRICHMENT_REVIEW.md). Owner-managed recorded audio and independent educator/learner validation remain open. The remaining A2 plan lives in [docs/A2_CURRICULUM.md](docs/A2_CURRICULUM.md).
-2. Generate and review the audio. Add a content authoring workflow and audio quality checks.
-3. Configure production PostgreSQL and SMTP, verify delivery and backups, and add account export/deletion and a published privacy policy before public launch.
-4. **Deferred by the owner until A1 and audio are ready:** build secure paid practice exams: authenticated purchases, one €4.95 attempt per payment, server-side scoring, provider webhooks, receipts, and clear retry/refund handling. Do not unlock an exam based on a browser redirect alone.
-5. Add result breakdowns and revision recommendations. Keep all standard lessons free.
+The v1 launch scope is A1, A2 and KNM, free guest-only access, adaptive study, practice exams, PWA installation and a standalone offline text library. B1 is explicitly introductory, not a complete course. Recorded audio, independent educator validation and device testing remain quality follow-ups. No paid exam, database or SMTP is required for public launch. See [release handover](docs/RELEASE_HANDOVER.md).
 
 ## Vocabulary lookup
 
