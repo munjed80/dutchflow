@@ -21,7 +21,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <main id="main-content" tabIndex={-1}>{children}</main></ReviewProvider></LearningProvider>
     <footer className="site-footer"><div className="shell footer-inner">
       <span dir="ltr">DutchFlow</span><p>هولندية أوضح، خطوة بعد خطوة.</p>
-      <a href="/install">تثبيت التطبيق</a><ThemeControl /><span>© {new Date().getFullYear()} · <a href="https://mhmit.nl" target="_blank" rel="noopener noreferrer">MHM IT</a></span>
+      <a href="/privacy">الخصوصية</a><a href="/install">تثبيت التطبيق</a><ThemeControl /><span>© {new Date().getFullYear()} · <a href="https://mhmit.nl" target="_blank" rel="noopener noreferrer">MHM IT</a></span>
     </div></footer>
   </body></html>;
 }
