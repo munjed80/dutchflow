@@ -1,0 +1,201 @@
+{
+  "listening": [
+    {
+      "id": "b1-listen-1",
+      "module": "daily",
+      "transcript": "De afspraak is verplaatst naar donderdagmiddag. Als dat niet uitkomt, kunt u vóór dinsdag een andere datum voorstellen. U hoeft daarvoor niet langs te komen.",
+      "prompt": "ماذا يستطيع المستمع فعله إذا لم يناسبه الموعد؟",
+      "options": [
+        "اقتراح موعد آخر قبل الثلاثاء",
+        "الحضور شخصياً فقط",
+        "انتظار الخميس دون رد"
+      ],
+      "correctIndex": 0,
+      "explanation": "يمكن اقتراح موعد بديل قبل الثلاثاء."
+    },
+    {
+      "id": "b1-listen-2",
+      "module": "daily",
+      "transcript": "De monteur heeft de oorzaak gevonden, maar moet een onderdeel bestellen. U ontvangt een bericht zodra het onderdeel binnen is. Tot die tijd kunt u het apparaat beter niet gebruiken.",
+      "prompt": "لماذا لم ينته الإصلاح؟",
+      "options": [
+        "الفني لم يجد المشكلة",
+        "يحتاج الفني إلى طلب قطعة",
+        "الجهاز جديد"
+      ],
+      "correctIndex": 1,
+      "explanation": "يجب انتظار وصول القطعة."
+    },
+    {
+      "id": "b1-listen-3",
+      "module": "daily",
+      "transcript": "Uw bestelling ligt tot zaterdag klaar bij het afhaalpunt. Daarna wordt het pakket teruggestuurd. Neem bij het ophalen een identiteitsbewijs mee.",
+      "prompt": "ما الذي يحدث بعد السبت؟",
+      "options": [
+        "يصل طلب إضافي",
+        "يتغير العنوان",
+        "تُعاد الشحنة"
+      ],
+      "correctIndex": 2,
+      "explanation": "بعد السبت تعاد الشحنة."
+    },
+    {
+      "id": "b1-listen-4",
+      "module": "work",
+      "transcript": "We hebben besloten de vergadering een half uur later te beginnen, zodat iedereen de stukken vooraf kan lezen. De locatie blijft hetzelfde.",
+      "prompt": "لماذا تأخر بدء الاجتماع؟",
+      "options": [
+        "لإتاحة وقت لقراءة المستندات",
+        "لتغيير القاعة",
+        "لإلغاء العرض"
+      ],
+      "correctIndex": 0,
+      "explanation": "الهدف قراءة المستندات قبل الاجتماع."
+    },
+    {
+      "id": "b1-listen-5",
+      "module": "work",
+      "transcript": "De nieuwe medewerker kent het systeem nog niet goed. Daarom werkt zij de eerste week samen met een ervaren collega. Vanaf volgende week probeert zij de gewone taken zelfstandig uit te voeren.",
+      "prompt": "ما دور الزميل في الأسبوع الأول؟",
+      "options": [
+        "تقييم الراتب",
+        "مساعدة الموظفة الجديدة",
+        "استبدالها"
+      ],
+      "correctIndex": 1,
+      "explanation": "تعمل مع زميل ذي خبرة في البداية."
+    },
+    {
+      "id": "b1-listen-6",
+      "module": "work",
+      "transcript": "Hoewel het eerste voorstel goedkoper is, kiezen we voorlopig voor het tweede. Daarmee kunnen we de werkzaamheden sneller afronden. Over een maand bekijken we of deze keuze goed heeft uitgepakt.",
+      "prompt": "لماذا اختير المقترح الثاني؟",
+      "options": [
+        "لأنه الأرخص",
+        "لأنه يلغي العمل",
+        "لأنه يتيح إنهاء العمل أسرع"
+      ],
+      "correctIndex": 2,
+      "explanation": "السرعة سبب الاختيار."
+    },
+    {
+      "id": "b1-listen-7",
+      "module": "society",
+      "transcript": "De bewoners wilden aanvankelijk een grotere speeltuin. Tijdens het overleg bleek echter dat er ook behoefte was aan een rustige ontmoetingsplek. Daarom wordt nu een ontwerp gemaakt dat beide wensen combineert.",
+      "prompt": "ما الهدف من التصميم الجديد؟",
+      "options": [
+        "الجمع بين الرغبتين",
+        "إزالة كل المساحات",
+        "إلغاء التشاور"
+      ],
+      "correctIndex": 0,
+      "explanation": "يجمع التصميم اللعب ومكان اللقاء الهادئ."
+    },
+    {
+      "id": "b1-listen-8",
+      "module": "society",
+      "transcript": "De organisator verwacht meer bezoekers dan vorig jaar. Toch is er geen extra parkeerruimte beschikbaar. Bezoekers wordt daarom gevraagd zoveel mogelijk met de fiets of het openbaar vervoer te komen.",
+      "prompt": "ما طلب المنظم؟",
+      "options": [
+        "الحضور بالسيارة",
+        "استخدام الدراجة أو النقل العام قدر الإمكان",
+        "عدم الحضور"
+      ],
+      "correctIndex": 1,
+      "explanation": "السبب محدودية مواقف السيارات."
+    },
+    {
+      "id": "b1-listen-9",
+      "module": "society",
+      "transcript": "In het eerste artikel wordt vooral de mening van de schrijver beschreven. Het tweede artikel bevat ook cijfers uit een onderzoek. Om een goed beeld te krijgen, wil ik de bronnen van die cijfers controleren.",
+      "prompt": "ماذا يريد المستمع التحقق منه؟",
+      "options": [
+        "اسم الصحيفة فقط",
+        "سعر الاشتراك",
+        "مصادر الأرقام"
+      ],
+      "correctIndex": 2,
+      "explanation": "يريد التحقق من مصادر بيانات البحث."
+    }
+  ],
+  "production": [
+    {
+      "id": "b1-production-1",
+      "module": "daily",
+      "skill": "writing",
+      "prompt": "اكتب رسالة إلى المؤجر: صف مشكلة متكررة، اذكر ما فعلته، واطلب موعد إصلاح.",
+      "model": "Geachte heer of mevrouw, sinds vorige week werkt de verwarming niet goed. Ik heb het probleem telefonisch gemeld, maar nog geen reactie ontvangen. Kunt u mij laten weten wanneer een monteur kan langskomen? Met vriendelijke groet, Sam.",
+      "checks": [
+        "وصفت المشكلة ومدتها",
+        "ذكرت الإجراء السابق",
+        "طلبت حلاً محدداً",
+        "استخدمت افتتاحاً وختاماً مناسبين"
+      ]
+    },
+    {
+      "id": "b1-production-2",
+      "module": "daily",
+      "skill": "speaking",
+      "prompt": "اتصل افتراضياً بمكتب خدمات: اشرح أنك لا تستطيع حضور موعد واقترح بديلين.",
+      "model": "Goedemiddag, ik kan dinsdag helaas niet komen vanwege mijn werk. Zou woensdagmiddag of vrijdagochtend mogelijk zijn? Ik hoor graag welke tijd beschikbaar is.",
+      "checks": [
+        "شرحت سبب التعذر",
+        "اقترحت بديلين",
+        "طلبت التأكيد",
+        "استخدمت لغة مهذبة"
+      ]
+    },
+    {
+      "id": "b1-production-3",
+      "module": "work",
+      "skill": "writing",
+      "prompt": "اكتب تحديثاً لمديرك يذكر ما اكتمل، وما تأخر، وحلاً مقترحاً.",
+      "model": "Beste collega, de eerste twee onderdelen zijn afgerond. Het laatste onderdeel kost meer tijd dan verwacht. Ik stel voor om vrijdag een voorlopige versie te leveren en de rest maandag af te maken. Laat me weten of dat haalbaar is.",
+      "checks": [
+        "ذكرت ما اكتمل",
+        "شرحت التأخير",
+        "اقترحت موعداً",
+        "ربطت الأفكار بوضوح"
+      ]
+    },
+    {
+      "id": "b1-production-4",
+      "module": "work",
+      "skill": "speaking",
+      "prompt": "قدم عرضاً قصيراً عن خيارين للتدريب المهني ووضح تفضيلك.",
+      "model": "De eerste cursus is goedkoper, terwijl de tweede beter aansluit bij mijn werk. Hoewel de tweede meer tijd kost, kies ik daarvoor omdat ik de nieuwe vaardigheden direct kan gebruiken.",
+      "checks": [
+        "قارنت الخيارين",
+        "ذكرت ميزة وعيباً",
+        "حددت تفضيلك",
+        "بررت القرار"
+      ]
+    },
+    {
+      "id": "b1-production-5",
+      "module": "society",
+      "skill": "writing",
+      "prompt": "اكتب رأياً إلى مجموعة الحي حول تحسين مكان عام، مع حجة واعتراض وحل وسط.",
+      "model": "Volgens mij heeft onze buurt meer groene ruimte nodig. Daardoor kunnen bewoners elkaar vaker ontmoeten. Ik begrijp dat onderhoud geld kost. Daarom stel ik voor om eerst een klein deel van het plein te vergroenen.",
+      "checks": [
+        "قدمت رأياً واضحاً",
+        "ذكرت حجة",
+        "أشرت لاعتراض",
+        "اقترحت حلاً وسطاً"
+      ]
+    },
+    {
+      "id": "b1-production-6",
+      "module": "society",
+      "skill": "speaking",
+      "prompt": "لخص نقاشاً افتراضياً عن ساعات المكتبة لشخص لم يحضره.",
+      "model": "Sommige bewoners willen dat de bibliotheek langer openblijft. Anderen maken zich zorgen over de kosten. We hebben nog geen definitief besluit genomen. Het voorstel is om één extra avond uit te proberen.",
+      "checks": [
+        "نقلت الرأيين",
+        "فرقت بين اقتراح وقرار",
+        "لخصت النقاش",
+        "استخدمت لغة مترابطة"
+      ]
+    }
+  ]
+}
