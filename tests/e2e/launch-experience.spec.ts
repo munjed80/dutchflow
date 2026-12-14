@@ -18,7 +18,7 @@ test("B1 introduction is discoverable without claiming complete curriculum",asyn
  await page.goto("/");
  await page.getByRole("link",{name:"استكشف وحدات B1 ←"}).click();
  await expect(page.getByText("هذا ليس منهج B1 كاملاً.",{exact:false})).toBeVisible();
- await page.locator('a[href="/b1/b1-opinion"]').click();
+ await page.locator('.b1-module a[href="/b1/b1-opinion"]').click();
  await expect(page.getByRole("heading",{name:"التعبير عن الرأي"})).toBeVisible();
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
 });
