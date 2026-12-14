@@ -9,3 +9,6 @@ Nine separate listening questions require completed playback and permit ungraded
 
 ## Final practice forms
 Two nine-question forms cover reading, grammar and vocabulary equally. Submitted attempts record exam evidence per unit in the shared study memory, with recent-practice recommendations linked from B1 and the main dashboard. The independent B1 progress record remains separate; clearing it does not delete shared exam evidence (managed in the study dashboard). These forms are not calibrated placement or official exams.
+
+## Guided course order
+Ten stages of six lessons each are defined in b1-path.json. The course catalogue uses collapsible stages; resume selects the first unreviewed lesson in this order, and previous/next navigation follows the same sequence across stage boundaries. Independent skills and final exams are separate optional sections. No artificial access locks are applied. The thematic order is a pedagogical design choice, not validated CEFR sequencing.
