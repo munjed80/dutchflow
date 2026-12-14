@@ -139,7 +139,8 @@ test("unconfigured deployments retain guest learning and show a clear account me
     await expect(page.getByRole("heading", { name: "الحسابات غير متاحة حالياً" })).toBeVisible();
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
     await page.getByRole("button", { name: "القائمة", exact: true }).click();
-    await expect(page.getByRole("navigation").getByRole("link", { name: "حسابي" })).toBeVisible();
+    await expect(page.getByRole("navigation", { name: "القائمة الرئيسية" }).getByRole("link", { name: "حسابي" })).toHaveCount(0);
+    await expect(page.getByRole("navigation", { name: "القائمة الرئيسية" }).getByRole("link", { name: "مساحتي" })).toBeVisible();
     expect((await page.request.post("http://127.0.0.1:3102/api/auth/sign-in/magic-link", { data: { email: "nobody@example.test" } })).status()).toBe(503);
     await page.goto("http://127.0.0.1:3102/learn/pharmacy");
     for (const [index, question] of lessons.find((lesson) => lesson.slug === "pharmacy")!.questions.entries()) await page.locator(".quiz-question").nth(index).getByRole("radio").nth(question.correctIndex).check();
