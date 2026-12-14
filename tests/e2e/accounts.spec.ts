@@ -138,6 +138,7 @@ test("unconfigured deployments retain guest learning and show a clear account me
     await page.goto("http://127.0.0.1:3102/account");
     await expect(page.getByRole("heading", { name: "الحسابات غير متاحة حالياً" })).toBeVisible();
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+    await page.getByRole("button", { name: "القائمة", exact: true }).click();
     await expect(page.getByRole("navigation").getByRole("link", { name: "حسابي" })).toBeVisible();
     expect((await page.request.post("http://127.0.0.1:3102/api/auth/sign-in/magic-link", { data: { email: "nobody@example.test" } })).status()).toBe(503);
     await page.goto("http://127.0.0.1:3102/learn/pharmacy");
