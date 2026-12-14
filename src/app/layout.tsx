@@ -10,6 +10,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: { default: "DutchFlow — تعلّم الهولندية للحياة اليومية", template: "%s | DutchFlow" },
+  icons: { icon: "/app-icon.svg", apple: "/app-icon.svg" },
   description: "تعلّم الهولندية بالعربية من مواقف الحياة الحقيقية. دروس وتمارين واختبارات تدريبية مجانية لتعلم اللغة الهولندية.",
 };
 
