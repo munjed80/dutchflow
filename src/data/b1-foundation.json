@@ -14,8 +14,21 @@
     "correctIndex": 0,
     "task": "عبّر عن رأيك في وسائل النقل مستخدماً Ik vind dat.",
     "module": "society",
-    "vocabulary": [],
-    "model": ""
+    "vocabulary": [
+      {
+        "dutch": "aanleggen",
+        "arabic": "ينشئ"
+      },
+      {
+        "dutch": "veilig",
+        "arabic": "آمن"
+      },
+      {
+        "dutch": "het fietspad",
+        "arabic": "مسار الدراجات"
+      }
+    ],
+    "model": "Ik vind dat er meer veilige fietspaden nodig zijn."
   },
   {
     "id": "b1-work",
@@ -32,8 +45,21 @@
     "correctIndex": 1,
     "task": "اقترح حلاً لمشكلة في العمل واذكر السبب.",
     "module": "work",
-    "vocabulary": [],
-    "model": ""
+    "vocabulary": [
+      {
+        "dutch": "de bestelling",
+        "arabic": "الطلبية"
+      },
+      {
+        "dutch": "opnieuw",
+        "arabic": "مجدداً"
+      },
+      {
+        "dutch": "verdelen",
+        "arabic": "يوزع"
+      }
+    ],
+    "model": "Ik stel voor dat we de taken anders verdelen, omdat een collega afwezig is."
   },
   {
     "id": "b1-formal",
@@ -50,8 +76,21 @@
     "correctIndex": 2,
     "task": "اكتب رسالة متابعة قصيرة ومهذبة عن طلب سابق.",
     "module": "daily",
-    "vocabulary": [],
-    "model": ""
+    "vocabulary": [
+      {
+        "dutch": "de aanvraag",
+        "arabic": "الطلب"
+      },
+      {
+        "dutch": "indienen",
+        "arabic": "يقدم"
+      },
+      {
+        "dutch": "ontvangen",
+        "arabic": "يتلقى"
+      }
+    ],
+    "model": "Geachte heer of mevrouw, kunt u mij laten weten wanneer ik een reactie kan verwachten? Met vriendelijke groet, Sam."
   },
   {
     "id": "b1-story",
@@ -68,8 +107,21 @@
     "correctIndex": 0,
     "task": "احك عن تجربة تعلمت منها شيئاً باستخدام toen وsindsdien.",
     "module": "daily",
-    "vocabulary": [],
-    "model": ""
+    "vocabulary": [
+      {
+        "dutch": "de bestemming",
+        "arabic": "الوجهة"
+      },
+      {
+        "dutch": "instappen",
+        "arabic": "يركب"
+      },
+      {
+        "dutch": "sindsdien",
+        "arabic": "منذ ذلك الحين"
+      }
+    ],
+    "model": "Toen ik een keer de verkeerde bus nam, kwam ik te laat. Sindsdien controleer ik het busnummer."
   },
   {
     "id": "b1-housing",
@@ -291,7 +343,7 @@
   {
     "id": "b1-digital",
     "title": "الخدمات الرقمية",
-    "text": "Om het formulier in te dienen, moet ik eerst inloggen. Ik heb mijn wachtwoord vergeten en wil het herstellen. Op de website staat dat ik een e-mail ontvang waarmee ik een nieuw wachtwoord kan instellen.",
+    "text": "Om het formulier in te dienen, moet ik eerst inloggen. Ik ben mijn wachtwoord vergeten en wil het herstellen. Op de website staat dat ik een e-mail ontvang waarmee ik een nieuw wachtwoord kan instellen.",
     "translation": "لتقديم الاستمارة يجب أن أسجل الدخول أولاً. نسيت كلمة المرور وأريد استعادتها. يذكر الموقع أنني سأتلقى بريداً إلكترونياً أستطيع من خلاله تعيين كلمة مرور جديدة.",
     "rule": "Om ... te تعبر عن الغرض. Waarmee تشير إلى الأداة أو الوسيلة.",
     "prompt": "كيف يستطيع المستخدم تعيين كلمة مرور جديدة؟",
