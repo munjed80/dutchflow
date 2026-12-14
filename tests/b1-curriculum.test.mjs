@@ -4,7 +4,7 @@ import {readFile} from "node:fs/promises";
 import {renderOfflineCourse} from "../scripts/generate-offline-reader.mjs";
 const units=JSON.parse(await readFile(new URL("../src/data/b1-foundation.json",import.meta.url),"utf8"));
 test("B1 units have stable identities, valid answer keys and contextual learning material",()=>{
- assert.equal(units.length,20);
+ assert.equal(units.length,60);
  assert.equal(new Set(units.map(u=>u.id)).size,units.length);
  for(const u of units){
   assert.match(u.id,/^b1-[a-z-]+$/);
