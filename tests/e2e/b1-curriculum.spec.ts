@@ -1,0 +1,22 @@
+import {test,expect} from "@playwright/test";
+import units from "../../src/data/b1-foundation.json";
+test("B1 catalogue and every unit route are accessible",async({page,request})=>{
+ await page.setViewportSize({width:320,height:844});
+ await page.goto("/b1");
+ await expect(page.locator(".b1-module")).toHaveCount(3);
+ await expect(page.locator(".b1-module .lesson-tile")).toHaveCount(20);
+ for(const u of units)expect((await request.get("/b1/"+u.id)).status()).toBe(200);
+ await page.locator('a[href="/b1/b1-housing"]').click();
+ await expect(page.getByRole("heading",{name:"السكن والخدمات",exact:true})).toBeVisible();
+ await expect(page.locator(".b1-vocabulary dt")).toHaveCount(3);
+ await page.getByText("الترجمة العربية",{exact:true}).click();
+ await expect(page.getByText(units.find(u=>u.id==="b1-housing")!.translation,{exact:true})).toBeVisible();
+ await page.locator(".b1-course fieldset").getByRole("radio").first().check();
+ await page.getByRole("button",{name:"تحقّق من الإجابة"}).click();
+ await expect(page.getByText("إجابة صحيحة.",{exact:true})).toBeVisible();
+ await page.getByText("قارن مع النموذج",{exact:true}).click();
+ await expect(page.getByText(units.find(u=>u.id==="b1-housing")!.model,{exact:true})).toBeVisible();
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ await page.getByRole("link",{name:"الوحدة التالية ←"}).click();
+ await expect(page.getByRole("heading",{name:"شرح الأعراض",exact:true})).toBeVisible();
+});
