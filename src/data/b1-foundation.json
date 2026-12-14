@@ -618,5 +618,625 @@
       }
     ],
     "model": "Om mijn doel te bereiken, wil ik iedere week tijd vrijmaken om Nederlands te oefenen."
+  },
+  {
+    "id": "b1-insurance",
+    "module": "daily",
+    "title": "التواصل مع شركة التأمين",
+    "text": "Ik heb een rekening ontvangen voor een behandeling. Volgens mijn polis wordt een deel vergoed, maar ik weet niet welk bedrag ik zelf moet betalen. Daarom vraag ik de verzekeraar om een overzicht van de vergoeding.",
+    "translation": "تلقيت فاتورة لعلاج. بحسب وثيقة التأمين يُعوض جزء منها، لكنني لا أعرف المبلغ الذي يجب أن أدفعه بنفسي. لذلك أطلب من شركة التأمين بيان التعويض.",
+    "rule": "Het wordt vergoed: المبني للمجهول. Welk bedrag ik moet betalen: سؤال غير مباشر.",
+    "prompt": "ماذا يطلب المتحدث؟",
+    "options": [
+      "بيان التعويض",
+      "موعد طبي",
+      "وثيقة سفر"
+    ],
+    "correctIndex": 0,
+    "task": "اكتب استفساراً عن تكاليف علاج افتراضي.",
+    "vocabulary": [
+      {
+        "dutch": "de polis",
+        "arabic": "وثيقة التأمين"
+      },
+      {
+        "dutch": "vergoeden",
+        "arabic": "يعوض"
+      },
+      {
+        "dutch": "het overzicht",
+        "arabic": "البيان"
+      }
+    ],
+    "model": "Kunt u mij laten weten welk deel van de rekening wordt vergoed?"
+  },
+  {
+    "id": "b1-library",
+    "module": "daily",
+    "title": "استخدام المكتبة",
+    "text": "De bibliotheek organiseert iedere maand een bijeenkomst voor mensen die Nederlands oefenen. Deelnemers hoeven geen lid te zijn, maar moeten zich vooraf aanmelden. Wie niet kan komen, wordt gevraagd zich af te melden.",
+    "translation": "تنظم المكتبة لقاءً شهرياً لمتعلمي الهولندية. لا يشترط أن يكون المشاركون أعضاء، لكن عليهم التسجيل مسبقاً. ويُطلب ممن لا يستطيع الحضور إلغاء تسجيله.",
+    "rule": "Hoeven ... niet te تعبر عن عدم الضرورة، وmoeten تعبر عن الإلزام.",
+    "prompt": "ما الشرط للمشاركة؟",
+    "options": [
+      "الاشتراك المدفوع",
+      "التسجيل مسبقاً",
+      "شراء كتاب"
+    ],
+    "correctIndex": 1,
+    "task": "اشرح لصديق شروط المشاركة.",
+    "vocabulary": [
+      {
+        "dutch": "de bijeenkomst",
+        "arabic": "اللقاء"
+      },
+      {
+        "dutch": "zich aanmelden",
+        "arabic": "يسجل"
+      },
+      {
+        "dutch": "zich afmelden",
+        "arabic": "يلغي التسجيل"
+      }
+    ],
+    "model": "Je hoeft geen lid te zijn, maar je moet je wel vooraf aanmelden."
+  },
+  {
+    "id": "b1-contract",
+    "module": "work",
+    "title": "قراءة اتفاق عمل",
+    "text": "In het voorstel staat dat ik vier dagen per week zal werken. De werktijden worden in overleg vastgesteld. Voordat ik akkoord ga, wil ik weten hoe wijzigingen in het rooster worden aangekondigd en bij wie ik terechtkan met vragen.",
+    "translation": "ورد في العرض أنني سأعمل أربعة أيام أسبوعياً. تحدد ساعات العمل بالتشاور. قبل الموافقة أريد معرفة كيفية الإعلان عن تغييرات الجدول ومن يمكنني الرجوع إليه عند الاستفسار.",
+    "rule": "Zal + مصدر للمستقبل؛ in overleg تعني بالتشاور؛ bij wie يقدم سؤالاً غير مباشر.",
+    "prompt": "ما الذي يريد توضيحه قبل الموافقة؟",
+    "options": [
+      "لون الزي",
+      "عنوان منزله",
+      "كيفية إبلاغه بتغييرات الجدول"
+    ],
+    "correctIndex": 2,
+    "task": "اكتب سؤالين عن اتفاق عمل افتراضي.",
+    "vocabulary": [
+      {
+        "dutch": "het voorstel",
+        "arabic": "العرض"
+      },
+      {
+        "dutch": "het rooster",
+        "arabic": "الجدول"
+      },
+      {
+        "dutch": "in overleg",
+        "arabic": "بالتشاور"
+      }
+    ],
+    "model": "Hoe word ik geïnformeerd als mijn rooster verandert?"
+  },
+  {
+    "id": "b1-feedback",
+    "module": "work",
+    "title": "تلقي الملاحظات المهنية",
+    "text": "Mijn leidinggevende zei dat mijn werk nauwkeurig is, maar dat ik sneller moet aangeven wanneer ik hulp nodig heb. Ik heb gevraagd om concrete voorbeelden, zodat ik beter weet wat er van mij wordt verwacht. Over twee weken bespreken we mijn voortgang opnieuw.",
+    "translation": "قال المسؤول إن عملي دقيق لكن علي الإشارة بصورة أسرع عندما أحتاج المساعدة. طلبت أمثلة محددة لأفهم التوقعات بصورة أفضل. سنناقش تقدمي مجدداً بعد أسبوعين.",
+    "rule": "قال إن: zei dat. Zodat تقدم الغرض أو النتيجة المقصودة.",
+    "prompt": "ماذا طلب الموظف؟",
+    "options": [
+      "أمثلة محددة",
+      "إجازة طويلة",
+      "تغيير القسم"
+    ],
+    "correctIndex": 0,
+    "task": "رد على ملاحظة مهنية واقترح خطوة للتحسن.",
+    "vocabulary": [
+      {
+        "dutch": "nauwkeurig",
+        "arabic": "دقيق"
+      },
+      {
+        "dutch": "de leidinggevende",
+        "arabic": "المسؤول"
+      },
+      {
+        "dutch": "de voortgang",
+        "arabic": "التقدم"
+      }
+    ],
+    "model": "Bedankt voor de feedback. Ik zal eerder om hulp vragen."
+  },
+  {
+    "id": "b1-meeting",
+    "module": "work",
+    "title": "تلخيص اجتماع",
+    "text": "Tijdens het overleg hebben we afgesproken dat de eerste versie vrijdag klaar moet zijn. Fatima verzamelt de gegevens en ik schrijf de samenvatting. Mocht er vertraging ontstaan, dan informeren we elkaar uiterlijk donderdag.",
+    "translation": "اتفقنا أثناء الاجتماع على أن تكون النسخة الأولى جاهزة الجمعة. تجمع فاطمة البيانات وأكتب أنا الملخص. إذا حدث تأخير سنبلغ بعضنا بحلول الخميس على أقصى تقدير.",
+    "rule": "Mocht ... dan صيغة شرطية؛ uiterlijk تحدد آخر موعد.",
+    "prompt": "متى يجب الإبلاغ عن التأخير؟",
+    "options": [
+      "الجمعة مساءً",
+      "بحلول الخميس",
+      "بعد أسبوع"
+    ],
+    "correctIndex": 1,
+    "task": "لخص اجتماعاً وحدد المسؤوليات والمواعيد.",
+    "vocabulary": [
+      {
+        "dutch": "het overleg",
+        "arabic": "الاجتماع"
+      },
+      {
+        "dutch": "uiterlijk",
+        "arabic": "على أقصى تقدير"
+      },
+      {
+        "dutch": "de samenvatting",
+        "arabic": "الملخص"
+      }
+    ],
+    "model": "We hebben afgesproken dat ik de samenvatting uiterlijk vrijdag afmaak."
+  },
+  {
+    "id": "b1-study-skills",
+    "module": "work",
+    "title": "تنظيم الدراسة",
+    "text": "Ik merkte dat ik veel woorden herkende zonder ze zelf te kunnen gebruiken. Daarom oefen ik nu met korte gesprekken waarin ik de nieuwe woorden actief toepas. Aan het einde van de week kijk ik welke woorden ik nog moet herhalen.",
+    "translation": "لاحظت أنني أتعرف إلى كلمات كثيرة دون القدرة على استخدامها. لذلك أتدرب الآن على محادثات قصيرة أستخدم فيها الكلمات الجديدة فعلياً. وفي نهاية الأسبوع أراجع الكلمات التي ما زلت بحاجة إلى تكرارها.",
+    "rule": "Zonder ... te تعبر عن غياب فعل؛ waarin يحيل إلى المحادثات.",
+    "prompt": "ما الذي تغير في طريقة الدراسة؟",
+    "options": [
+      "توقف عن التكرار",
+      "يقرأ فقط",
+      "يستخدم الكلمات فعلياً في المحادثات"
+    ],
+    "correctIndex": 2,
+    "task": "صف طريقة تعلمك وكيف ستقيس تقدمك.",
+    "vocabulary": [
+      {
+        "dutch": "herkennen",
+        "arabic": "يتعرف إلى"
+      },
+      {
+        "dutch": "toepassen",
+        "arabic": "يطبق"
+      },
+      {
+        "dutch": "herhalen",
+        "arabic": "يكرر"
+      }
+    ],
+    "model": "Ik wil nieuwe woorden niet alleen herkennen, maar ook actief gebruiken."
+  },
+  {
+    "id": "b1-school-parent",
+    "module": "daily",
+    "title": "التواصل مع المدرسة",
+    "text": "De docent heeft ons uitgenodigd voor een gesprek over de ontwikkeling van onze dochter. Ik wil vooraf opschrijven welke vragen ik heb, vooral over haar taalontwikkeling en de ondersteuning die zij op school krijgt. Na het gesprek wil ik de afspraken kort samenvatten.",
+    "translation": "دعانا المدرس إلى لقاء بشأن تطور ابنتنا. أريد تدوين أسئلتي مسبقاً، خصوصاً عن تطورها اللغوي والدعم الذي تتلقاه في المدرسة. بعد اللقاء أريد تلخيص الاتفاقات.",
+    "rule": "Die verwijst naar de ondersteuning؛ vooraf وna تحددان ترتيب الأحداث.",
+    "prompt": "ما الذي يريد الوالد فعله بعد اللقاء؟",
+    "options": [
+      "تلخيص الاتفاقات",
+      "إلغاء الدراسة",
+      "تغيير اسم المدرسة"
+    ],
+    "correctIndex": 0,
+    "task": "حضّر ثلاثة أسئلة للقاء مدرسي افتراضي.",
+    "vocabulary": [
+      {
+        "dutch": "de ontwikkeling",
+        "arabic": "التطور"
+      },
+      {
+        "dutch": "de ondersteuning",
+        "arabic": "الدعم"
+      },
+      {
+        "dutch": "samenvatten",
+        "arabic": "يلخص"
+      }
+    ],
+    "model": "Welke ondersteuning krijgt mijn dochter en hoe kunnen we thuis helpen?"
+  },
+  {
+    "id": "b1-public-service",
+    "module": "daily",
+    "title": "فهم تعليمات إدارية",
+    "text": "In de brief staat dat mijn aanvraag pas wordt behandeld als alle documenten zijn ontvangen. Een van de bijlagen ontbreekt nog. Ik wil weten of ik die digitaal kan nasturen of dat ik opnieuw een afspraak moet maken.",
+    "translation": "تذكر الرسالة أن طلبي لن يعالج إلا بعد استلام جميع المستندات. لا يزال أحد المرفقات ناقصاً. أريد معرفة هل يمكنني إرساله إلكترونياً لاحقاً أم يجب حجز موعد جديد.",
+    "rule": "Pas ... als تعني فقط عندما؛ of تربط الاحتمالين في سؤال غير مباشر.",
+    "prompt": "ما المشكلة؟",
+    "options": [
+      "الطلب مرفوض نهائياً",
+      "أحد المرفقات ناقص",
+      "الموعد غداً"
+    ],
+    "correctIndex": 1,
+    "task": "اكتب طلب توضيح عن مستند ناقص.",
+    "vocabulary": [
+      {
+        "dutch": "behandelen",
+        "arabic": "يعالج"
+      },
+      {
+        "dutch": "de bijlage",
+        "arabic": "المرفق"
+      },
+      {
+        "dutch": "nasturen",
+        "arabic": "يرسل لاحقاً"
+      }
+    ],
+    "model": "Kan ik de ontbrekende bijlage digitaal nasturen?"
+  },
+  {
+    "id": "b1-consumer",
+    "module": "daily",
+    "title": "مقارنة عروض الشراء",
+    "text": "De eerste aanbieder vraagt minder per maand, maar rekent eenmalige aansluitkosten. Bij de tweede aanbieder zijn die kosten inbegrepen. Om de aanbiedingen eerlijk te vergelijken, bereken ik de totale kosten over een heel jaar.",
+    "translation": "يطلب المزود الأول مبلغاً شهرياً أقل لكنه يفرض رسوم توصيل لمرة واحدة. أما الثاني فتلك الرسوم مشمولة. لمقارنة العرضين بصورة عادلة أحسب إجمالي التكلفة لسنة كاملة.",
+    "rule": "Inbegrepen zijn تعني أن الشيء مشمول؛ om ... te للغرض.",
+    "prompt": "كيف سيقارن العرضين؟",
+    "options": [
+      "باللون",
+      "بالإعلان",
+      "بإجمالي التكلفة السنوية"
+    ],
+    "correctIndex": 2,
+    "task": "قارن عرضين افتراضيين مع توضيح عوامل الاختيار.",
+    "vocabulary": [
+      {
+        "dutch": "de aanbieder",
+        "arabic": "المزود"
+      },
+      {
+        "dutch": "eenmalig",
+        "arabic": "لمرة واحدة"
+      },
+      {
+        "dutch": "inbegrepen",
+        "arabic": "مشمول"
+      }
+    ],
+    "model": "Ik vergelijk niet alleen de maandprijs, maar ook de bijkomende kosten."
+  },
+  {
+    "id": "b1-community",
+    "module": "society",
+    "title": "المشاركة في اجتماع الحي",
+    "text": "Tijdens de buurtbijeenkomst kwamen verschillende ideeën naar voren. Een aantal bewoners wilde meer groen, terwijl anderen vooral aandacht vroegen voor verkeersveiligheid. Uiteindelijk besloten we beide voorstellen uit te werken voordat we een keuze maken.",
+    "translation": "ظهرت عدة أفكار خلال اجتماع الحي. أراد بعض السكان مزيداً من المساحات الخضراء، بينما طلب آخرون الاهتمام بالسلامة المرورية. في النهاية قررنا تطوير المقترحين قبل الاختيار.",
+    "rule": "Terwijl للمقارنة، uiteindelijk للنتيجة النهائية.",
+    "prompt": "ماذا قرر السكان؟",
+    "options": [
+      "دراسة المقترحين",
+      "رفض كل الأفكار",
+      "اختيار مشروع فوراً"
+    ],
+    "correctIndex": 0,
+    "task": "اعرض اقتراحاً لتحسين حي افتراضي.",
+    "vocabulary": [
+      {
+        "dutch": "naar voren komen",
+        "arabic": "يظهر"
+      },
+      {
+        "dutch": "uitwerken",
+        "arabic": "يطور"
+      },
+      {
+        "dutch": "de verkeersveiligheid",
+        "arabic": "السلامة المرورية"
+      }
+    ],
+    "model": "Ik stel voor dat we eerst onderzoeken welke maatregelen haalbaar zijn."
+  },
+  {
+    "id": "b1-media",
+    "module": "society",
+    "title": "تمييز الرأي من الحقيقة",
+    "text": "De schrijver noemt het nieuwe plan een groot succes, maar geeft weinig cijfers. In een ander artikel worden zowel voordelen als nadelen genoemd. Ik wil de argumenten vergelijken voordat ik zelf een oordeel vorm.",
+    "translation": "يصف الكاتب الخطة الجديدة بأنها نجاح كبير لكنه يقدم أرقاماً قليلة. وفي مقال آخر تذكر المزايا والعيوب معاً. أريد مقارنة الحجج قبل تكوين رأيي.",
+    "rule": "Zowel ... als تعني كلا الأمرين؛ voordat تعني قبل أن.",
+    "prompt": "لماذا يقارن المقالين؟",
+    "options": [
+      "لشراء الصحيفة",
+      "لتكوين رأي مدروس",
+      "لحفظ العنوان"
+    ],
+    "correctIndex": 1,
+    "task": "ميز بين حقيقة ورأي في خبر افتراضي.",
+    "vocabulary": [
+      {
+        "dutch": "het voordeel",
+        "arabic": "الميزة"
+      },
+      {
+        "dutch": "het nadeel",
+        "arabic": "العيب"
+      },
+      {
+        "dutch": "het argument",
+        "arabic": "الحجة"
+      }
+    ],
+    "model": "Volgens de schrijver is het plan succesvol, maar ik wil eerst de cijfers zien."
+  },
+  {
+    "id": "b1-inclusion",
+    "module": "society",
+    "title": "التواصل مع أشخاص جدد",
+    "text": "Toen ik bij de sportvereniging kwam, kende ik bijna niemand. Een lid stelde mij aan de anderen voor en legde uit hoe de trainingen verliepen. Daardoor voelde ik me sneller op mijn gemak. Inmiddels help ik zelf nieuwe leden.",
+    "translation": "عندما انضممت إلى النادي الرياضي لم أكن أعرف أحداً تقريباً. قدمّني عضو للآخرين وشرح سير التدريبات. وبذلك شعرت بالارتياح بصورة أسرع. الآن أساعد الأعضاء الجدد بنفسي.",
+    "rule": "Inmiddels تشير إلى تطور حدث حتى الوقت الحالي؛ zich op zijn gemak voelen تعني الشعور بالراحة.",
+    "prompt": "ماذا يفعل المتحدث الآن؟",
+    "options": [
+      "غادر النادي",
+      "يتدرب وحده دائماً",
+      "يساعد الأعضاء الجدد"
+    ],
+    "correctIndex": 2,
+    "task": "صف تجربة الانضمام إلى مجموعة جديدة.",
+    "vocabulary": [
+      {
+        "dutch": "de vereniging",
+        "arabic": "الجمعية"
+      },
+      {
+        "dutch": "voorstellen",
+        "arabic": "يقدم شخصاً"
+      },
+      {
+        "dutch": "inmiddels",
+        "arabic": "في هذه الأثناء"
+      }
+    ],
+    "model": "In het begin kende ik niemand, maar inmiddels heb ik nieuwe contacten."
+  },
+  {
+    "id": "b1-event",
+    "module": "society",
+    "title": "تنظيم نشاط جماعي",
+    "text": "Voor het buurtfeest zoeken we nog mensen die willen helpen. De taken worden verdeeld op basis van beschikbaarheid. Als iemand onverwacht verhinderd is, zoeken we samen een vervanger, zodat het programma door kan gaan.",
+    "translation": "نبحث عن أشخاص للمساعدة في احتفال الحي. توزع المهام بحسب التفرغ. إذا تعذر حضور شخص بشكل مفاجئ نبحث معاً عن بديل كي يستمر البرنامج.",
+    "rule": "Op basis van تعني بناء على؛ zodat للغاية أو النتيجة.",
+    "prompt": "كيف يتعامل الفريق مع غياب متطوع؟",
+    "options": [
+      "يبحث عن بديل",
+      "يلغي الاحتفال تلقائياً",
+      "يغير المكان دائماً"
+    ],
+    "correctIndex": 0,
+    "task": "خطط لنشاط جماعي ووزع المهام.",
+    "vocabulary": [
+      {
+        "dutch": "beschikbaarheid",
+        "arabic": "التفرغ"
+      },
+      {
+        "dutch": "verhinderd",
+        "arabic": "متعذر الحضور"
+      },
+      {
+        "dutch": "de vervanger",
+        "arabic": "البديل"
+      }
+    ],
+    "model": "Als iemand niet kan komen, verdelen we de taken opnieuw."
+  },
+  {
+    "id": "b1-apology",
+    "module": "society",
+    "title": "تصحيح سوء فهم",
+    "text": "Ik dacht dat we om acht uur zouden afspreken, maar blijkbaar had ik het bericht verkeerd gelezen. Het spijt me dat je hebt moeten wachten. Voortaan zal ik de tijd nog even bevestigen voordat ik vertrek.",
+    "translation": "ظننت أننا سنلتقي الثامنة، لكن يبدو أنني قرأت الرسالة خطأ. آسف لأنك اضطررت للانتظار. من الآن سأؤكد الوقت قبل المغادرة.",
+    "rule": "Zouden تستخدم هنا للمستقبل من منظور الماضي؛ blijkbaar تعني على ما يبدو.",
+    "prompt": "ما الذي سيفعله مستقبلاً؟",
+    "options": [
+      "لن يلتقي بأحد",
+      "سيؤكد الوقت",
+      "سيغير هاتفه"
+    ],
+    "correctIndex": 1,
+    "task": "اعتذر عن سوء فهم واشرح كيف ستتفاداه.",
+    "vocabulary": [
+      {
+        "dutch": "blijkbaar",
+        "arabic": "على ما يبدو"
+      },
+      {
+        "dutch": "het spijt me",
+        "arabic": "آسف"
+      },
+      {
+        "dutch": "voortaan",
+        "arabic": "من الآن فصاعداً"
+      }
+    ],
+    "model": "Het spijt me dat ik de afspraak verkeerd heb begrepen."
+  },
+  {
+    "id": "b1-explanation",
+    "module": "work",
+    "title": "شرح إجراء لزميل",
+    "text": "Voordat je het apparaat gebruikt, controleer je of alle onderdelen goed vastzitten. Vervolgens voer je de stappen uit die in de handleiding staan. Als iets niet duidelijk is, vraag dan om uitleg in plaats van zelf te gokken.",
+    "translation": "قبل استخدام الجهاز تحقق من تثبيت جميع الأجزاء جيداً. ثم نفذ الخطوات الواردة في الدليل. إذا كان شيء غير واضح فاطلب شرحاً بدلاً من التخمين.",
+    "rule": "Voordat للترتيب الزمني، vervolgens للخطوة التالية، in plaats van ... te للبديل.",
+    "prompt": "ماذا تفعل إن لم تفهم التعليمات؟",
+    "options": [
+      "تتجاهلها",
+      "تخمن",
+      "تطلب شرحاً"
+    ],
+    "correctIndex": 2,
+    "task": "اشرح إجراءً يومياً من ثلاث خطوات.",
+    "vocabulary": [
+      {
+        "dutch": "de handleiding",
+        "arabic": "دليل الاستخدام"
+      },
+      {
+        "dutch": "uitvoeren",
+        "arabic": "ينفذ"
+      },
+      {
+        "dutch": "gokken",
+        "arabic": "يخمن"
+      }
+    ],
+    "model": "Controleer eerst de instellingen en volg daarna de instructies."
+  },
+  {
+    "id": "b1-decision",
+    "module": "work",
+    "title": "اتخاذ قرار مهني",
+    "text": "Ik heb twee mogelijkheden: ik kan langer in mijn huidige functie blijven of een opleiding volgen waarmee ik later ander werk kan doen. Beide keuzes hebben gevolgen voor mijn inkomen en tijd. Ik wil daarom eerst een haalbaar plan opstellen.",
+    "translation": "لدي خياران: البقاء مدة أطول في وظيفتي الحالية أو متابعة دراسة تمكنني لاحقاً من عمل آخر. لكل خيار آثار على دخلي ووقتي. لذلك أريد وضع خطة قابلة للتنفيذ أولاً.",
+    "rule": "Of ... of للخيارات، waarmee تشير إلى الوسيلة، gevolgen hebben voor تعني له آثار على.",
+    "prompt": "ما الذي يريد فعله أولاً؟",
+    "options": [
+      "وضع خطة واقعية",
+      "ترك العمل فوراً",
+      "إلغاء الدراسة"
+    ],
+    "correctIndex": 0,
+    "task": "قارن خيارين مهنيين وبين آثار كل منهما.",
+    "vocabulary": [
+      {
+        "dutch": "de mogelijkheid",
+        "arabic": "الإمكانية"
+      },
+      {
+        "dutch": "het gevolg",
+        "arabic": "الأثر"
+      },
+      {
+        "dutch": "opstellen",
+        "arabic": "يضع"
+      }
+    ],
+    "model": "Ik wil eerst bekijken welke keuze op lange termijn het beste bij mij past."
+  },
+  {
+    "id": "b1-return",
+    "module": "daily",
+    "title": "التعامل مع خدمة العملاء",
+    "text": "Het product werkt niet zoals in de beschrijving stond. Ik heb de handleiding gevolgd en het apparaat opnieuw ingesteld, zonder resultaat. Ik wil de verkoper uitleggen wat ik al heb geprobeerd en vragen welke oplossing mogelijk is.",
+    "translation": "لا يعمل المنتج كما ورد في الوصف. اتبعت الدليل وأعدت ضبط الجهاز دون نتيجة. أريد شرح ما جربته للبائع والسؤال عن الحل الممكن.",
+    "rule": "Zoals تشير إلى المطابقة، zonder resultaat تعني دون نتيجة.",
+    "prompt": "ماذا يريد من البائع؟",
+    "options": [
+      "إعلان جديد",
+      "حلاً للمشكلة",
+      "دليلاً للسفر"
+    ],
+    "correctIndex": 1,
+    "task": "اكتب رسالة تصف مشكلة والخطوات التي جربتها.",
+    "vocabulary": [
+      {
+        "dutch": "de beschrijving",
+        "arabic": "الوصف"
+      },
+      {
+        "dutch": "opnieuw instellen",
+        "arabic": "يعيد الضبط"
+      },
+      {
+        "dutch": "zonder resultaat",
+        "arabic": "دون نتيجة"
+      }
+    ],
+    "model": "Ik heb het apparaat opnieuw ingesteld, maar het probleem is niet opgelost."
+  },
+  {
+    "id": "b1-weather",
+    "module": "daily",
+    "title": "تعديل الخطط حسب الطقس",
+    "text": "Voor morgen wordt veel regen verwacht. Daardoor is het buitenprogramma mogelijk niet haalbaar. We hebben een binnenruimte gereserveerd voor het geval het weer tegenvalt. Vanavond nemen we een definitief besluit.",
+    "translation": "يتوقع هطول أمطار كثيرة غداً. لذلك قد لا يكون البرنامج الخارجي قابلاً للتنفيذ. حجزنا مكاناً داخلياً في حال ساء الطقس. سنتخذ قراراً نهائياً مساء اليوم.",
+    "rule": "Voor het geval تعني تحسباً لاحتمال؛ definitief تعني نهائي.",
+    "prompt": "ما الخطة البديلة؟",
+    "options": [
+      "إلغاء كل الأنشطة",
+      "السفر",
+      "استخدام مكان داخلي"
+    ],
+    "correctIndex": 2,
+    "task": "اشرح خطة بديلة لنشاط عند سوء الطقس.",
+    "vocabulary": [
+      {
+        "dutch": "tegenvallen",
+        "arabic": "يخيب التوقع"
+      },
+      {
+        "dutch": "reserveren",
+        "arabic": "يحجز"
+      },
+      {
+        "dutch": "definitief",
+        "arabic": "نهائي"
+      }
+    ],
+    "model": "Voor het geval het regent, kunnen we de activiteit binnen organiseren."
+  },
+  {
+    "id": "b1-interview",
+    "module": "work",
+    "title": "مقابلة العمل",
+    "text": "Tijdens het gesprek werd mij gevraagd waarom ik van baan wilde veranderen. Ik legde uit dat ik meer verantwoordelijkheid zoek en graag nieuwe vaardigheden wil ontwikkelen. Daarna vroeg ik welke begeleiding nieuwe medewerkers krijgen.",
+    "translation": "سُئلت أثناء المقابلة عن سبب رغبتي في تغيير الوظيفة. شرحت أنني أبحث عن مسؤولية أكبر وأرغب في تطوير مهارات جديدة. ثم سألت عن الدعم الذي يتلقاه الموظفون الجدد.",
+    "rule": "Werd mij gevraagd مبني للمجهول في الماضي؛ waarom ik ... wilde سؤال منقول.",
+    "prompt": "لماذا يريد تغيير الوظيفة؟",
+    "options": [
+      "لتحمل مسؤولية أكبر وتطوير مهاراته",
+      "لتقليل ساعات النوم",
+      "للانتقال إلى مدرسة"
+    ],
+    "correctIndex": 0,
+    "task": "تدرب على إجابة سؤال عن دوافعك المهنية.",
+    "vocabulary": [
+      {
+        "dutch": "de verantwoordelijkheid",
+        "arabic": "المسؤولية"
+      },
+      {
+        "dutch": "de vaardigheid",
+        "arabic": "المهارة"
+      },
+      {
+        "dutch": "de begeleiding",
+        "arabic": "الإرشاد"
+      }
+    ],
+    "model": "Ik zoek een functie waarin ik mij verder kan ontwikkelen."
+  },
+  {
+    "id": "b1-recap",
+    "module": "society",
+    "title": "نقل معلومات إلى الآخرين",
+    "text": "Een collega kon niet bij de bijeenkomst zijn. Ik heb de belangrijkste besluiten genoteerd en wil hem kort informeren. Daarbij maak ik duidelijk welke afspraken definitief zijn en over welke punten nog overleg nodig is.",
+    "translation": "لم يتمكن زميل من حضور اللقاء. سجلت أهم القرارات وأريد إطلاعه عليها بإيجاز. أوضح له الاتفاقات النهائية والنقاط التي تحتاج إلى مزيد من التشاور.",
+    "rule": "Daarbij تشير إلى ما يصاحب الفعل؛ welke وover welke تقدمان أسئلة غير مباشرة.",
+    "prompt": "ما الذي يجب توضيحه للزميل؟",
+    "options": [
+      "أسماء جميع الحاضرين",
+      "القرارات النهائية والنقاط المفتوحة",
+      "ألوان القاعة"
+    ],
+    "correctIndex": 1,
+    "task": "انقل مضمون اجتماع افتراضي لشخص غائب.",
+    "vocabulary": [
+      {
+        "dutch": "noteren",
+        "arabic": "يدون"
+      },
+      {
+        "dutch": "het besluit",
+        "arabic": "القرار"
+      },
+      {
+        "dutch": "informeren",
+        "arabic": "يطلع"
+      }
+    ],
+    "model": "Dit zijn de definitieve afspraken; over de overige punten moeten we nog overleggen."
   }
 ]
