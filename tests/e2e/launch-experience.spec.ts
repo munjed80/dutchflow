@@ -30,7 +30,7 @@ test("offline reader is cached and account pages are not",async({page,context})=
  await page.goto("/offline-reader.html");
  await expect(page.getByRole("heading",{name:"مكتبة القراءة · A1 وA2 وB1"})).toBeVisible();
  await page.goto("/account");
- const cached=await page.evaluate(async()=>{const cache=await caches.open("dutchflow-offline-v3");return(await cache.keys()).map(r=>new URL(r.url).pathname);});
+ const cached=await page.evaluate(async()=>{const cache=await caches.open("dutchflow-offline-v4");return(await cache.keys()).map(r=>new URL(r.url).pathname);});
  expect(cached).toContain("/offline-reader.html");
  expect(cached.some(p=>p.startsWith("/account")||p.startsWith("/api/"))).toBe(false);
  await context.setOffline(true);

@@ -1,6 +1,8 @@
 "use client";
 
 import Link from "next/link";
+import { useLearning } from "./LearningProvider";
+import { useState } from "react";
 import { usePathname, useSearchParams } from "next/navigation";
 
 const links = [
@@ -24,6 +26,8 @@ export function SiteHeaderFallback() {
 }
 
 function HeaderNavigation({ pathname, level }: { pathname: string; level: "A1" | "A2" }) {
+  const { enabled } = useLearning();
+  const [expanded,setExpanded] = useState(false);
   const learningRoute = /^\/(learn|reading|vocabulary|scenarios|grammar|pronunciation|curriculum|a1-practice|a2(?:[/-]|$))/.test(pathname);
   const catalogueHref = level === "A2" ? "/learn?level=A2" : "/learn";
 
@@ -32,13 +36,15 @@ function HeaderNavigation({ pathname, level }: { pathname: string; level: "A1" |
     <header className="site-header">
       <div className="shell header-inner">
         <Link className="brand" href="/" aria-label="DutchFlow — الرئيسية">
-          <span className="brand-mark" aria-hidden="true">d<span>.</span></span>
-          <span dir="ltr">DutchFlow</span>
+          <span className="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M9 10h10c9 0 15 6 15 14s-6 14-15 14H9V10Z" stroke="currentColor" strokeWidth="5" strokeLinejoin="round"/><path d="m22 24 7 6 10-13" stroke="#ffb57d" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round"/></svg></span>
+          <span className="brand-wordmark" dir="ltr">Dutch<span>Flow</span><small>LEARN · LIVE · BELONG</small></span>
         </Link>
-        <nav className="main-nav" aria-label="القائمة الرئيسية">
-          {links.map((link) => (
+        <button className="nav-toggle" type="button" aria-expanded={expanded} aria-controls="primary-navigation" onClick={()=>setExpanded(v=>!v)}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d={expanded?"M6 6l12 12M18 6 6 18":"M4 6h16M4 12h16M4 18h16"}/></svg> القائمة</button>
+        <nav id="primary-navigation" className={`main-nav${expanded?" nav-open":""}`} aria-label="القائمة الرئيسية">
+          {links.filter(link=>link.href!=="/account"||enabled).map((link) => (
             <Link
               key={link.href}
+              onClick={()=>setExpanded(false)}
               href={link.href === "/learn" ? catalogueHref : link.href === "/progress" && level === "A2" ? "/progress?level=A2" : link.href}
               aria-current={pathname === link.href ? "page" : link.href === "/learn" && learningRoute ? "location" : undefined}
             >

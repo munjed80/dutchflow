@@ -287,3 +287,28 @@ test('all forty legacy completions survive expansion and lead to lesson forty-on
   await page.goto('/knm/progress');
   await expect(page.getByRole('heading', { name: 'أكملت 40 من 48 تدريب درس' })).toBeVisible();
 });
+
+test("KNM lesson and timed exam answers retain readable colors in both themes",async({page})=>{
+ await page.setViewportSize({width:390,height:844});
+ for(const theme of ["dark","light"] as const){
+  await page.emulateMedia({colorScheme:theme});
+  for(const entry of [{url:`/knm/lessons/${lessons[0].slug}`,start:"ابدأ تدريب الدرس"},{url:"/knm/exams/practice-1",start:"ابدأ الامتحان التدريبي"}]){
+   await page.goto(entry.url);
+   await page.evaluate(()=>sessionStorage.clear());
+   await page.reload();
+   await expect(page.locator("html")).toHaveAttribute("data-theme",theme);
+   await page.getByRole("button",{name:entry.start,exact:true}).click();
+   const option=page.locator(".knm-option").first();
+   const fg=theme==="dark"?"rgb(238, 243, 251)":"rgb(27, 44, 70)";
+   await expect(option).toHaveCSS("background-color",theme==="dark"?"rgb(32, 45, 64)":"rgb(255, 255, 255)");
+   await expect(option.locator("span")).toHaveCSS("color",fg);
+   await option.getByRole("radio").check();
+   await expect(option).toHaveCSS("background-color",theme==="dark"?"rgb(41, 57, 77)":"rgb(241, 245, 250)");
+   await expect(option.locator("span")).toHaveCSS("color",fg);
+   await page.getByRole("button",{name:"علّم السؤال للعودة إليه"}).click();
+   await expect(page.locator(".knm-flag")).toHaveCSS("color",fg);
+   await expect(page.locator(".knm-question-nav button").first()).toHaveCSS("color",fg);
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+  }
+ }
+});
