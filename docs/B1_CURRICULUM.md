@@ -6,3 +6,6 @@ This is an expanded foundation, not complete or calibrated CEFR B1 coverage. It 
 
 ## Independent skills and progress
 Nine separate listening questions require completed playback and permit ungraded skips. Three writing and three speaking tasks have model responses and four self-assessed communication criteria each. A separate versioned browser record stores reviewed unit IDs, latest assessed listening answers and self-assessment counts; raw drafts and voice are not retained. The B1 catalogue shows progress and the first unreviewed unit, and provides a confirmed reset independent of A1/A2. This is not yet a full adaptive integration or calibrated B1 exam.
+
+## Final practice forms
+Two nine-question forms cover reading, grammar and vocabulary equally. Submitted attempts record exam evidence per unit in the shared study memory, with recent-practice recommendations linked from B1 and the main dashboard. The independent B1 progress record remains separate; clearing it does not delete shared exam evidence (managed in the study dashboard). These forms are not calibrated placement or official exams.
