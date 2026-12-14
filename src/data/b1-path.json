@@ -1,0 +1,132 @@
+[
+  {
+    "id": "foundation",
+    "title": "الانتقال من A2 إلى B1",
+    "goal": "ربط الجمل وسرد الأحداث والتعبير عن الرأي",
+    "lessonIds": [
+      "b1-story",
+      "b1-apology",
+      "b1-opinion",
+      "b1-cultural",
+      "b1-inclusion",
+      "b1-study-skills"
+    ]
+  },
+  {
+    "id": "daily",
+    "title": "الحياة اليومية وتنظيم الوقت",
+    "goal": "شرح الاحتياجات والمواعيد والرحلات",
+    "lessonIds": [
+      "b1-calendar",
+      "b1-transport",
+      "b1-travel",
+      "b1-weather",
+      "b1-planning",
+      "b1-appointment-report"
+    ]
+  },
+  {
+    "id": "services",
+    "title": "السكن والصحة والخدمات",
+    "goal": "وصف المشكلات وطلب التوضيح والمساعدة",
+    "lessonIds": [
+      "b1-housing",
+      "b1-rental",
+      "b1-health",
+      "b1-pharmacy",
+      "b1-insurance",
+      "b1-school-parent"
+    ]
+  },
+  {
+    "id": "administration",
+    "title": "المراسلات والإجراءات",
+    "goal": "فهم التعليمات وصياغة الطلبات الرسمية",
+    "lessonIds": [
+      "b1-formal",
+      "b1-digital",
+      "b1-form",
+      "b1-public-service",
+      "b1-library",
+      "b1-consumer"
+    ]
+  },
+  {
+    "id": "money",
+    "title": "المشتريات والميزانية",
+    "goal": "المقارنة والتفاوض وتقديم الشكاوى",
+    "lessonIds": [
+      "b1-finances",
+      "b1-budget",
+      "b1-return",
+      "b1-complaint",
+      "b1-misleading-ad",
+      "b1-neighbours"
+    ]
+  },
+  {
+    "id": "career",
+    "title": "العمل والتعليم",
+    "goal": "شرح الخبرات والدوافع والخيارات المستقبلية",
+    "lessonIds": [
+      "b1-education",
+      "b1-employment",
+      "b1-interview",
+      "b1-contract",
+      "b1-training",
+      "b1-future"
+    ]
+  },
+  {
+    "id": "teamwork",
+    "title": "التواصل المهني",
+    "goal": "توزيع المهام والتعامل مع الملاحظات والمشكلات",
+    "lessonIds": [
+      "b1-work",
+      "b1-team",
+      "b1-feedback",
+      "b1-meeting",
+      "b1-deadline",
+      "b1-safety-report"
+    ]
+  },
+  {
+    "id": "presentation",
+    "title": "نقل المعلومات والعرض",
+    "goal": "شرح الإجراءات وتلخيص النقاش وتقديم الحجج",
+    "lessonIds": [
+      "b1-explanation",
+      "b1-recap",
+      "b1-presentation",
+      "b1-decision",
+      "b1-course-reflection",
+      "b1-information"
+    ]
+  },
+  {
+    "id": "society",
+    "title": "المجتمع والمشاركة",
+    "goal": "فهم الأخبار والمبادرات ومناقشة الاحتياجات",
+    "lessonIds": [
+      "b1-news",
+      "b1-community",
+      "b1-volunteering",
+      "b1-event",
+      "b1-charity",
+      "b1-environment"
+    ]
+  },
+  {
+    "id": "integration",
+    "title": "التواصل المستقل والمشروع الختامي",
+    "goal": "مقارنة الآراء وتقديم مقترحات مترابطة",
+    "lessonIds": [
+      "b1-media",
+      "b1-civic",
+      "b1-public-transport-opinion",
+      "b1-debate",
+      "b1-identity",
+      "b1-final-project"
+    ]
+  }
+]
