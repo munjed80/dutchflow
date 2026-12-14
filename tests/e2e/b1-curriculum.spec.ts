@@ -4,7 +4,7 @@ test("B1 catalogue and every unit route are accessible",async({page,request})=>{
  await page.setViewportSize({width:320,height:844});
  await page.goto("/b1");
  await expect(page.locator(".b1-module")).toHaveCount(3);
- await expect(page.locator(".b1-module .lesson-tile")).toHaveCount(20);
+ await expect(page.locator(".b1-module .lesson-tile")).toHaveCount(60);
  for(const u of units)expect((await request.get("/b1/"+u.id)).status()).toBe(200);
  await page.locator('a[href="/b1/b1-housing"]').click();
  await expect(page.getByRole("heading",{name:"السكن والخدمات",exact:true})).toBeVisible();
