@@ -1,0 +1,272 @@
+[
+  {
+    "id": "b1-exam-1",
+    "lesson": "b1-housing",
+    "skill": "reading",
+    "passage": "De verhuurder kan de ramen pas in mei vervangen. Tot die tijd biedt hij aan om de tochtstrips te vernieuwen. De bewoners mogen vóór vrijdag laten weten of zij daarmee akkoord gaan.",
+    "prompt": "ما الحل المؤقت؟",
+    "options": [
+      "تجديد شرائط منع تسرب الهواء",
+      "استبدال المنزل",
+      "تأجيل الرد إلى مايو"
+    ],
+    "correctIndex": 0,
+    "explanation": "الحل المؤقت هو تجديد tochtstrips إلى حين استبدال النوافذ.",
+    "form": 1
+  },
+  {
+    "id": "b1-exam-2",
+    "lesson": "b1-deadline",
+    "skill": "reading",
+    "passage": "Het rapport is inhoudelijk klaar, maar de cijfers moeten nog worden gecontroleerd. De opdrachtgever heeft ermee ingestemd dat we eerst een voorlopige versie sturen.",
+    "prompt": "ما الذي لم يكتمل؟",
+    "options": [
+      "كتابة الموضوع",
+      "التحقق من الأرقام",
+      "اختيار العميل"
+    ],
+    "correctIndex": 1,
+    "explanation": "المحتوى جاهز، لكن التحقق من الأرقام متبقٍ.",
+    "form": 1
+  },
+  {
+    "id": "b1-exam-3",
+    "lesson": "b1-debate",
+    "skill": "reading",
+    "passage": "De deelnemers waren het eens over het doel, maar niet over de uitvoering. Daarom wordt eerst een klein experiment uitgevoerd voordat een definitief besluit wordt genomen.",
+    "prompt": "ما الخطوة التالية؟",
+    "options": [
+      "اتخاذ قرار نهائي فوراً",
+      "رفض الهدف",
+      "إجراء تجربة محدودة"
+    ],
+    "correctIndex": 2,
+    "explanation": "التجربة تسبق القرار النهائي.",
+    "form": 1
+  },
+  {
+    "id": "b1-exam-4",
+    "lesson": "b1-feedback",
+    "skill": "grammar",
+    "passage": "Mijn collega vroeg wanneer ___.",
+    "prompt": "اختر ترتيب الجملة الصحيح.",
+    "options": [
+      "ik het verslag kon sturen",
+      "kon ik het verslag sturen",
+      "ik kon het verslag sturen"
+    ],
+    "correctIndex": 0,
+    "explanation": "في السؤال غير المباشر تأتي مجموعة الأفعال في نهاية الجملة التابعة.",
+    "form": 1
+  },
+  {
+    "id": "b1-exam-5",
+    "lesson": "b1-form",
+    "skill": "grammar",
+    "passage": "Nadat ik de e-mail ___, ontdekte ik de fout.",
+    "prompt": "اختر الماضي الأسبق المناسب.",
+    "options": [
+      "verstuur",
+      "had verstuurd",
+      "zal versturen"
+    ],
+    "correctIndex": 1,
+    "explanation": "had verstuurd يوضح أن الإرسال سبق اكتشاف الخطأ.",
+    "form": 1
+  },
+  {
+    "id": "b1-exam-6",
+    "lesson": "b1-library",
+    "skill": "grammar",
+    "passage": "U hoeft geen afspraak ___.",
+    "prompt": "أكمل تركيب hoeven.",
+    "options": [
+      "maken",
+      "gemaakt",
+      "te maken"
+    ],
+    "correctIndex": 2,
+    "explanation": "hoeven مع النفي يتطلب te قبل المصدر.",
+    "form": 1
+  },
+  {
+    "id": "b1-exam-7",
+    "lesson": "b1-insurance",
+    "skill": "vocabulary",
+    "passage": "De verzekeraar heeft een deel van de kosten vergoed.",
+    "prompt": "ما معنى vergoed؟",
+    "options": [
+      "عوّض",
+      "ضاعف",
+      "أجّل"
+    ],
+    "correctIndex": 0,
+    "explanation": "vergoeden تعني تعويض التكلفة.",
+    "form": 1
+  },
+  {
+    "id": "b1-exam-8",
+    "lesson": "b1-meeting",
+    "skill": "vocabulary",
+    "passage": "Stuur het document uiterlijk maandag.",
+    "prompt": "ما معنى uiterlijk؟",
+    "options": [
+      "ابتداءً من الاثنين",
+      "في موعد أقصاه الاثنين",
+      "بعد الاثنين"
+    ],
+    "correctIndex": 1,
+    "explanation": "uiterlijk تحدد الموعد النهائي.",
+    "form": 1
+  },
+  {
+    "id": "b1-exam-9",
+    "lesson": "b1-information",
+    "skill": "vocabulary",
+    "passage": "Ik wil de oorspronkelijke bron raadplegen.",
+    "prompt": "ما المقصود؟",
+    "options": [
+      "نشر الإعلان",
+      "حذف المصدر",
+      "الرجوع إلى المصدر الأصلي"
+    ],
+    "correctIndex": 2,
+    "explanation": "raadplegen تعني الرجوع إلى مصدر للاطلاع.",
+    "form": 1
+  },
+  {
+    "id": "b1-exam-10",
+    "lesson": "b1-return",
+    "skill": "reading",
+    "passage": "De klantenservice heeft een vervangend product aangeboden. De klant hoeft het defecte exemplaar pas terug te sturen nadat hij de vervanging heeft ontvangen.",
+    "prompt": "متى يعيد الزبون المنتج المعطل؟",
+    "options": [
+      "بعد استلام البديل",
+      "قبل استلام البديل",
+      "لا يعيده أبداً"
+    ],
+    "correctIndex": 0,
+    "explanation": "pas nadat تعني فقط بعد وقوع الحدث.",
+    "form": 2
+  },
+  {
+    "id": "b1-exam-11",
+    "lesson": "b1-training",
+    "skill": "reading",
+    "passage": "De werkgever wil de cursus betalen, mits de medewerker na afloop een korte presentatie geeft over wat hij heeft geleerd.",
+    "prompt": "ما شرط دفع تكاليف الدورة؟",
+    "options": [
+      "تغيير الوظيفة",
+      "تقديم عرض قصير بعد الدورة",
+      "إلغاء الدراسة"
+    ],
+    "correctIndex": 1,
+    "explanation": "mits تقدم شرطاً يجب تحقيقه.",
+    "form": 2
+  },
+  {
+    "id": "b1-exam-12",
+    "lesson": "b1-community",
+    "skill": "reading",
+    "passage": "Er zijn meer reacties ontvangen dan verwacht. De gemeente heeft daarom besloten de voorstellen pas volgende maand te bespreken, zodat alle reacties kunnen worden verwerkt.",
+    "prompt": "لماذا تأجل النقاش؟",
+    "options": [
+      "لعدم وصول أي رد",
+      "لإلغاء المشروع",
+      "لإتاحة معالجة جميع الردود"
+    ],
+    "correctIndex": 2,
+    "explanation": "الهدف من التأجيل معالجة الردود الكثيرة.",
+    "form": 2
+  },
+  {
+    "id": "b1-exam-13",
+    "lesson": "b1-opinion",
+    "skill": "grammar",
+    "passage": "Hoewel de oplossing duur is, ___.",
+    "prompt": "اختر الترتيب الصحيح.",
+    "options": [
+      "vind ik haar geschikt",
+      "ik vind haar geschikt",
+      "ik haar geschikt vind"
+    ],
+    "correctIndex": 0,
+    "explanation": "بعد الجملة التابعة المقدمة يأتي فعل الجملة الرئيسية قبل الفاعل.",
+    "form": 2
+  },
+  {
+    "id": "b1-exam-14",
+    "lesson": "b1-event",
+    "skill": "grammar",
+    "passage": "De taken moeten morgen ___.",
+    "prompt": "اختر المبني للمجهول.",
+    "options": [
+      "verdelen",
+      "worden verdeeld",
+      "verdeeld hebben"
+    ],
+    "correctIndex": 1,
+    "explanation": "moeten worden verdeeld تعني يجب توزيعها.",
+    "form": 2
+  },
+  {
+    "id": "b1-exam-15",
+    "lesson": "b1-study-skills",
+    "skill": "grammar",
+    "passage": "Ik oefen elke dag ___ mijn woordenschat te verbeteren.",
+    "prompt": "اختر أداة التعبير عن الغرض.",
+    "options": [
+      "dat",
+      "want",
+      "om"
+    ],
+    "correctIndex": 2,
+    "explanation": "om ... te تعبر عن الغرض.",
+    "form": 2
+  },
+  {
+    "id": "b1-exam-16",
+    "lesson": "b1-transport",
+    "skill": "vocabulary",
+    "passage": "De trein rijdt niet rechtstreeks.",
+    "prompt": "ما معنى rechtstreeks؟",
+    "options": [
+      "مباشرةً",
+      "مجاناً",
+      "متأخراً"
+    ],
+    "correctIndex": 0,
+    "explanation": "rechtstreeks تعني مباشرة دون محطة تبديل في هذا السياق.",
+    "form": 2
+  },
+  {
+    "id": "b1-exam-17",
+    "lesson": "b1-team",
+    "skill": "vocabulary",
+    "passage": "Deze controle wordt onnodig herhaald.",
+    "prompt": "ما معنى onnodig؟",
+    "options": [
+      "بسرعة",
+      "دون ضرورة",
+      "بانتظام"
+    ],
+    "correctIndex": 1,
+    "explanation": "onnodig تعني غير ضروري.",
+    "form": 2
+  },
+  {
+    "id": "b1-exam-18",
+    "lesson": "b1-media",
+    "skill": "vocabulary",
+    "passage": "Het artikel noemt zowel voordelen als nadelen.",
+    "prompt": "ما المقصود؟",
+    "options": [
+      "المزايا فقط",
+      "العيوب فقط",
+      "المزايا والعيوب معاً"
+    ],
+    "correctIndex": 2,
+    "explanation": "zowel ... als تشمل الأمرين معاً.",
+    "form": 2
+  }
+]
